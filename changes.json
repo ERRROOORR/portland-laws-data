@@ -1,0 +1,249 @@
+[
+ {
+  "date": "2026-12-28",
+  "collected_at": "2026-12-28T01:35:20+03:00",
+  "built_at": "2026-12-28T01:40:27+03:00",
+  "docs": [
+   {
+    "doc_id": "charter-3397007",
+    "short": "EMS・Внутренний устав организации Emergency Medical Service",
+    "title": "EMS・Внутренний устав организации Emergency Medical Service",
+    "url": "https://forum.majestic-rp.ru/threads/ems-vnutrennii-ustav-organizatsii-emergency-medical-service.3397007/",
+    "count": 101,
+    "status": "changed",
+    "articles": [
+     {
+      "id": "charter-3397007#2.9",
+      "num": "2.9",
+      "label": "EMS・Внутренний устав организации Emergency Medical Service 2.9",
+      "title": "Сотрудник обязан пройти интернатуру в течение 5 дней с момента вступления в организацию.",
+      "status": "added",
+      "parts": [
+       {
+        "ref": "",
+        "words": [
+         [
+          "=",
+          "2.9. Сотрудник обязан пройти интернатуру в течение 5 дней с момента вступления в организацию."
+         ]
+        ]
+       },
+       {
+        "ref": "прим.",
+        "words": [
+         [
+          "=",
+          "Примечание: К интернатуре относятся сотрудники младшего состава.\nИсключение: Неоплачиваемый отпуск."
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "id": "charter-3397007#8.2",
+      "num": "8.2",
+      "label": "EMS・Внутренний устав организации Emergency Medical Service 8.2",
+      "title": "В организации используется следующая система внутренней иерархии (рангов):",
+      "status": "changed",
+      "parts": [
+       {
+        "ref": "",
+        "words": [
+         [
+          "=",
+          "8.2. В организации используется следующая система внутренней иерархии (рангов):\n[Цитата: РУКОВОДЯЩИЙ СОСТАВ 15 — Head Doctor 14 — Deputy Head Doctor 13 — Assistant Head Doctor]\n[Цитата: СТАРШИЙ СОСТАВ 12 — Chief of the Department 11 — Deputy Chief of Department]\n[Цитата: СРЕДНИЙ СОСТАВ 10 — Senior Surgeon 9 — Surgeon 8 — Anesthesiologist 7 — Senior Therapist 6 — Therapist 5 — Senior Paramedic 4 — "
+         ],
+         [
+          "-",
+          "Paramedic]\n"
+         ],
+         [
+          "+",
+          "Paramedic 3 — Intern]\n"
+         ],
+         [
+          "=",
+          "[Цитата: МЛАДШИЙ СОСТАВ "
+         ],
+         [
+          "-",
+          "3 — Intern "
+         ],
+         [
+          "=",
+          "2 — Student 1 — Trainee]"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "doc_id": "charter-3753839",
+    "short": "Устав Sheriff Department",
+    "title": "Устав Sheriff Department",
+    "url": "https://forum.majestic-rp.ru/threads/ustav-sheriff-department.3753839/",
+    "count": 10,
+    "status": "added",
+    "articles": []
+   },
+   {
+    "doc_id": "charter-3744493",
+    "short": "Устав Sheriff Department",
+    "title": "Устав Sheriff Department",
+    "url": "https://forum.majestic-rp.ru/threads/ustav-sheriff-department.3744493/",
+    "count": 107,
+    "status": "removed",
+    "articles": []
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "collected_at": "2026-12-26T00:42:35+03:00",
+  "built_at": "2026-12-26T00:47:30+03:00",
+  "docs": [
+   {
+    "doc_id": "law-3693505",
+    "short": "Конституция",
+    "title": "Конституция штата San-Andreas",
+    "url": "https://forum.majestic-rp.ru/threads/konstitutsiya-shtata-san-andreas.3693505/",
+    "count": 85,
+    "status": "changed",
+    "articles": [
+     {
+      "id": "law-3693505#49",
+      "num": "49",
+      "label": "Конституция 49",
+      "title": "",
+      "status": "changed",
+      "parts": [
+       {
+        "ref": "",
+        "words": [
+         [
+          "=",
+          "Статья 49\nСудебные акты "
+         ],
+         [
+          "-",
+          "Президиума "
+         ],
+         [
+          "+",
+          "Председателя "
+         ],
+         [
+          "=",
+          "Верховного суда штата Сан-Андреас могут быть обжалованы в Федеральном суде.\nСудебные акты Верховного Суда штата Сан-Андреас, вынесенные судьей Верховного Суда штата Сан-Андреас единолично либо коллегией судей Верховного Суда штата Сан-Андреас, могут быть обжалованы Председателю Верховного Суда штата Сан-Андреас.\nСудебные акты Апелляционного Суда штата Сан-Андреас могут быть обжалованы в Верховный Суд штата Сан-Андреас.\nСудебные акты Окружного Суда штата Сан-Андреас могут быть обжалованы в Апелляционный Суд штата Сан-Андреас.\nОбжалование постановления суда не приостанавливает его действие и не ограничивает его законную силу. Действие обжалуемого судебного акта может быть приостановлено вышестоящим судом по ходатайству лиц, участвующих в деле."
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "doc_id": "law-3662955",
+    "short": "ПК",
+    "title": "Процессуальный кодекс штата San-Andreas",
+    "url": "https://forum.majestic-rp.ru/threads/protsessual-nyi-kodeks-shtata-san-andreas.3662955/",
+    "count": 83,
+    "status": "changed",
+    "articles": [
+     {
+      "id": "law-3662955#20",
+      "num": "20",
+      "label": "ПК 20",
+      "title": "Основания освобождения подозреваемого",
+      "status": "changed",
+      "parts": [
+       {
+        "ref": "ч. 1 прим.",
+        "words": [
+         [
+          "+",
+          "Примечание ч1: Частный адвокат, выступающий защитником задержанного, вправе направить сотруднику, проводившему задержание, официальное предложение об освобождении подзащитного."
+         ]
+        ]
+       },
+       {
+        "ref": "ч. 1 прим.",
+        "words": [
+         [
+          "+",
+          "Примечание ч2: Сотрудник обязан рассмотреть направленное предложение и принять по нему решение об освобождении либо об отказе с указанием мотива. Решение по предложению не может быть принято иным способом."
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "doc_id": "law-3662908",
+    "short": "Приложение №1 к УК",
+    "title": "Приложение к уголовному кодексу \"О закрытых и охраняемых территориях\"",
+    "url": "https://forum.majestic-rp.ru/threads/prilozheniye-k-ugolovnomu-kodeksu-o-zakrytykh-i-okhranyayemykh-territoriyakh.3662908/",
+    "count": 19,
+    "status": "changed",
+    "articles": [
+     {
+      "id": "law-3662908#3",
+      "num": "3",
+      "label": "Приложение №1 к УК 3",
+      "title": "Запрещен полный доступ всем, кроме:",
+      "status": "changed",
+      "parts": [
+       {
+        "ref": "прим.",
+        "words": [
+         [
+          "=",
+          "Примечание: посетители допускаются на территорию холла "
+         ],
+         [
+          "-",
+          "WN.\nИсключение: раздевалка и оружейный склад в Sheriff Department Сэнди-Шорс; раздевалка и оружейный склад в Sheriff Department Палето-Бэй; служебная парковка и иные служебные помещения в LSPD, не имеющие отношения к КПЗ и допросным комнатам."
+         ],
+         [
+          "+",
+          "WN."
+         ]
+        ]
+       },
+       {
+        "ref": "прим.",
+        "words": [
+         [
+          "+",
+          "Примечание: сотрудники Полицейского Департамента г. Лос-Сантос обладают беспрепятственным доступом на территорию участков LSPD; сотрудники Департамента шерифа - на территорию участков Sheriff Department; сотрудники Федерального расследовательского бюро - на территорию офиса FIB.\nИсключение: Раздевалка и оружейный склад в Sheriff Department Палето-Бэй; служебная парковка и иные служебные помещения в LSPD, не имеющие отношения к КПЗ и допросным комнатам."
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "doc_id": "charter-3753598",
+    "short": "Устав Los Santos Police Department",
+    "title": "Устав Los Santos Police Department",
+    "url": "https://forum.majestic-rp.ru/threads/ustav-los-santos-police-department.3753598/",
+    "count": 135,
+    "status": "added",
+    "articles": []
+   },
+   {
+    "doc_id": "charter-3744709",
+    "short": "Устав Los Santos Police Department",
+    "title": "Устав Los Santos Police Department",
+    "url": "https://forum.majestic-rp.ru/threads/ustav-los-santos-police-department.3744709/",
+    "count": 85,
+    "status": "removed",
+    "articles": []
+   }
+  ]
+ }
+]

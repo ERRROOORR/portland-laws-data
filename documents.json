@@ -1,0 +1,4774 @@
+[
+ {
+  "id": "law-3728251",
+  "kind": "law",
+  "title": "Административный Кодекс штата San-Andreas",
+  "short": "АК",
+  "url": "https://forum.majestic-rp.ru/threads/administrativnyi-kodeks-shtata-san-andreas.3728251/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-11-11T22:06:03+0300",
+  "last_edit": "2026-12-20T01:49:29+0300",
+  "status": "active",
+  "text_chars": 33195,
+  "articles": 81,
+  "hash": "c7dc19027c9df9437b3dae35a94fb57af036abc1",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "law-3693505",
+  "kind": "law",
+  "title": "Конституция штата San-Andreas",
+  "short": "Конституция",
+  "url": "https://forum.majestic-rp.ru/threads/konstitutsiya-shtata-san-andreas.3693505/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-23T14:35:30+0300",
+  "last_edit": "2026-12-26T00:12:14+0300",
+  "status": "active",
+  "text_chars": 31691,
+  "articles": 85,
+  "hash": "6939c375955e6eaa7f3b558b2608354e0337d99b",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11680107/",
+    "post_id": 11680107,
+    "author": "активити",
+    "posted": "2026-10-23T14:35:30+0300",
+    "last_edit": "2026-12-26T00:12:14+0300",
+    "images": [
+     "https://s.fotora.ru/d351297c094ec461.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3676268",
+  "kind": "law",
+  "title": "Конституционный закон «О судебной системе штата Сан-Андреас»",
+  "short": "КЗСС",
+  "url": "https://forum.majestic-rp.ru/threads/konstitutsionnyi-zakon-o-sudebnoi-sisteme-shtata-san-andreas.3676268/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-13T00:27:18+0300",
+  "last_edit": "2026-12-20T01:57:15+0300",
+  "status": "active",
+  "text_chars": 108022,
+  "articles": 82,
+  "hash": "14ff78e6e9fc424e7275a39a32b3b28cf684ac32",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "law-3662955",
+  "kind": "law",
+  "title": "Процессуальный кодекс штата San-Andreas",
+  "short": "ПК",
+  "url": "https://forum.majestic-rp.ru/threads/protsessual-nyi-kodeks-shtata-san-andreas.3662955/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-04T22:35:43+0300",
+  "last_edit": "2026-12-25T17:50:17+0300",
+  "status": "active",
+  "text_chars": 100598,
+  "articles": 84,
+  "hash": "87036279bd0049e2f94e25acd159ab8367affc77",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588339/",
+    "post_id": 11588339,
+    "author": "активити",
+    "posted": "2026-10-04T22:35:43+0300",
+    "last_edit": "2026-12-25T17:50:17+0300",
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3662771",
+  "kind": "law",
+  "title": "Дорожный кодекс штата San-Andreas",
+  "short": "ДК",
+  "url": "https://forum.majestic-rp.ru/threads/dorozhnyi-kodeks-shtata-san-andreas.3662771/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-04T21:15:22+0300",
+  "last_edit": "2026-12-20T01:45:47+0300",
+  "status": "active",
+  "text_chars": 19327,
+  "articles": 67,
+  "hash": "18ba1519c32406735998d217ff75d7b7988261b7",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11587773/",
+    "post_id": 11587773,
+    "author": "активити",
+    "posted": "2026-10-04T21:15:22+0300",
+    "last_edit": "2026-12-20T01:45:47+0300",
+    "images": [
+     "https://s.fotora.ru/d351297c094ec461.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3662765",
+  "kind": "law",
+  "title": "Уголовный кодекс штата San-Andreas",
+  "short": "УК",
+  "url": "https://forum.majestic-rp.ru/threads/ugolovnyi-kodeks-shtata-san-andreas.3662765/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-04T21:13:39+0300",
+  "last_edit": "2026-12-20T02:02:13+0300",
+  "status": "active",
+  "text_chars": 84765,
+  "articles": 156,
+  "hash": "63e62745174034f6be4ba5c67712d91ceef57ba2",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11587763/",
+    "post_id": 11587763,
+    "author": "активити",
+    "posted": "2026-10-04T21:13:39+0300",
+    "last_edit": "2026-12-20T02:02:13+0300",
+    "images": [
+     "https://s.fotora.ru/d351297c094ec461.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3569165",
+  "kind": "law",
+  "title": "Гражданский кодекс штата San-Andreas",
+  "short": "ГК",
+  "url": "https://forum.majestic-rp.ru/threads/grazhdanskii-kodeks-shtata-san-andreas.3569165/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Martin Hasler",
+  "posted": "2026-08-18T00:22:56+0300",
+  "last_edit": "2026-08-18T00:22:56+0300",
+  "status": "active",
+  "text_chars": 25638,
+  "articles": 38,
+  "hash": "acdf8e4d1178a107b267ce38b95ea93df9f664eb",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11299082/",
+    "post_id": 11299082,
+    "author": "Martin Hasler",
+    "posted": "2026-08-18T00:22:56+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/duRjE.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3569160",
+  "kind": "law",
+  "title": "Этический Кодекс штата San-Andreas",
+  "short": "ЭК",
+  "url": "https://forum.majestic-rp.ru/threads/eticheskii-kodeks-shtata-san-andreas.3569160/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Martin Hasler",
+  "posted": "2026-08-18T00:21:46+0300",
+  "last_edit": "2026-08-18T00:21:46+0300",
+  "status": "active",
+  "text_chars": 9373,
+  "articles": 31,
+  "hash": "781b1d09e1185936c8da262a8a3417fb9db3c48c",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11299068/",
+    "post_id": 11299068,
+    "author": "Martin Hasler",
+    "posted": "2026-08-18T00:21:46+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/duRjE.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3569143",
+  "kind": "law",
+  "title": "Трудовой Кодекс штата San-Andreas",
+  "short": "ТК",
+  "url": "https://forum.majestic-rp.ru/threads/trudovoi-kodeks-shtata-san-andreas.3569143/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Martin Hasler",
+  "posted": "2026-08-18T00:17:05+0300",
+  "last_edit": "2026-12-20T01:42:29+0300",
+  "status": "active",
+  "text_chars": 33668,
+  "articles": 33,
+  "hash": "2291c824597becfa40b01630b57ba1649b25f0cf",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11299037/",
+    "post_id": 11299037,
+    "author": "Martin Hasler",
+    "posted": "2026-08-18T00:17:05+0300",
+    "last_edit": "2026-12-20T01:42:29+0300",
+    "images": [
+     "https://i.yapx.ru/duRjE.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3728260",
+  "kind": "law",
+  "title": "Закон \"Об обеспечении неприкосновенности государственных служащих штата San-Andreas\"",
+  "short": "Закон о неприкосновенности госслужащих",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-ob-obespechenii-neprikosnovennosti-gosudarstvennykh-sluzhashchikh-shtata-san-andreas.3728260/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-11-11T22:12:09+0300",
+  "last_edit": "2026-11-15T00:44:26+0300",
+  "status": "active",
+  "text_chars": 7499,
+  "articles": 10,
+  "hash": "9e2f258a2bf6c05b513ad9c7befcb121ec415197",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "law-3693529",
+  "kind": "law",
+  "title": "Закон \"О регулировании оборота оружия, боеприпасов и спецсредств в штате San-Andreas\"",
+  "short": "ЗРОО",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-regulirovanii-oborota-oruzhiya-boyepripasov-i-spetssredstv-v-shtate-san-andreas.3693529/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-23T14:53:03+0300",
+  "last_edit": "2026-10-23T14:58:11+0300",
+  "status": "active",
+  "text_chars": 22760,
+  "articles": 49,
+  "hash": "b5db0ec53862c177410146d0b4749b7a40f9257b",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11680190/",
+    "post_id": 11680190,
+    "author": "активити",
+    "posted": "2026-10-23T14:53:03+0300",
+    "last_edit": "2026-10-23T14:58:11+0300",
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3693521",
+  "kind": "law",
+  "title": "Закон \"О деятельности Экстренной Медицинской Службы штата San-Andreas\"",
+  "short": "Закон об EMS",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-deyatel-nosti-ekstrennoi-meditsinskoi-sluzhby-shtata-san-andreas.3693521/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-23T14:47:43+0300",
+  "last_edit": "2026-12-20T01:53:35+0300",
+  "status": "active",
+  "text_chars": 25883,
+  "articles": 40,
+  "hash": "9a6d287075cebe9b0826c4153e2b5c315f915a3d",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11680147/",
+    "post_id": 11680147,
+    "author": "активити",
+    "posted": "2026-10-23T14:47:43+0300",
+    "last_edit": "2026-12-20T01:53:35+0300",
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3693510",
+  "kind": "law",
+  "title": "Закон \"О системе ордеров штата San-Andreas\"",
+  "short": "Закон об ордерах",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-sisteme-orderov-shtata-san-andreas.3693510/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-23T14:41:22+0300",
+  "last_edit": "2026-10-23T14:41:22+0300",
+  "status": "active",
+  "text_chars": 12991,
+  "articles": 19,
+  "hash": "d11c608ff2af093b04e6cf455576b8a51a0ae9fc",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11680125/",
+    "post_id": 11680125,
+    "author": "активити",
+    "posted": "2026-10-23T14:41:22+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3693500",
+  "kind": "law",
+  "title": "Конституционный закон \"О Правительстве штата San-Andreas\"",
+  "short": "КЗ о Правительстве",
+  "url": "https://forum.majestic-rp.ru/threads/konstitutsionnyi-zakon-o-pravitel-stve-shtata-san-andreas.3693500/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-23T14:32:30+0300",
+  "last_edit": "2026-10-23T14:32:30+0300",
+  "status": "active",
+  "text_chars": 31526,
+  "articles": 38,
+  "hash": "7d58f85819ba0f0969a7aa735dea6b62d6171f94",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11680096/",
+    "post_id": 11680096,
+    "author": "активити",
+    "posted": "2026-10-23T14:32:30+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3693495",
+  "kind": "law",
+  "title": "Закон «О деятельности Офиса Генерального прокурора штата Сан-Андреас»",
+  "short": "КЗ о прокуратуре",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-deyatel-nosti-ofisa-general-nogo-prokurora-shtata-san-andreas.3693495/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-23T14:30:20+0300",
+  "last_edit": "2026-12-16T00:12:55+0300",
+  "status": "active",
+  "text_chars": 29669,
+  "articles": 41,
+  "hash": "0c31be37495580999d91596f04aa6d90d3d93b4f",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11680087/",
+    "post_id": 11680087,
+    "author": "активити",
+    "posted": "2026-10-23T14:30:20+0300",
+    "last_edit": "2026-12-16T00:12:55+0300",
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3676276",
+  "kind": "law",
+  "title": "Конституционный закон \"О Сенате штата San-Andreas\"",
+  "short": "КЗ о Сенате",
+  "url": "https://forum.majestic-rp.ru/threads/konstitutsionnyi-zakon-o-senate-shtata-san-andreas.3676276/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-13T00:33:44+0300",
+  "last_edit": "2026-10-13T00:33:44+0300",
+  "status": "active",
+  "text_chars": 13486,
+  "articles": 49,
+  "hash": "08e80a3720fb6fffb3f9dee59088996ae52a46df",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "law-3662908",
+  "kind": "law",
+  "title": "Приложение к уголовному кодексу \"О закрытых и охраняемых территориях\"",
+  "short": "Приложение №1 к УК",
+  "url": "https://forum.majestic-rp.ru/threads/prilozheniye-k-ugolovnomu-kodeksu-o-zakrytykh-i-okhranyayemykh-territoriyakh.3662908/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-04T22:17:34+0300",
+  "last_edit": "2026-12-25T17:55:32+0300",
+  "status": "active",
+  "text_chars": 13803,
+  "articles": 19,
+  "hash": "92ea8e39f922bb4b6cf8cb948005edaf1f058e4a",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588217/",
+    "post_id": 11588217,
+    "author": "активити",
+    "posted": "2026-10-04T22:17:34+0300",
+    "last_edit": "2026-12-25T17:55:32+0300",
+    "images": [
+     "https://i.imgur.com/GwLcyKX.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588258/",
+    "post_id": 11588258,
+    "author": "активити",
+    "posted": "2026-10-04T22:23:31+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/zZy6L4g/123.png",
+     "https://i.ibb.co/ZMkK7Fz/gov-3.png",
+     "https://i.ibb.co/pzHbyQS/gov-4.png",
+     "https://s.fotora.ru/fde5d321c41f8b31.png",
+     "https://i.ibb.co/S3ZDxv1/fib-4.png",
+     "https://i.ibb.co/P4QpmjR/fib-3.png",
+     "https://i.ibb.co/ys9PHHL/fib-1.png",
+     "https://i.ibb.co/NTYWcF1/fib-2.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588308/",
+    "post_id": 11588308,
+    "author": "активити",
+    "posted": "2026-10-04T22:31:19+0300",
+    "last_edit": null,
+    "images": [
+     "https://lh7-us.googleusercontent.com/docsz/AD_4nXctPXggtLum5MM8PU6IzXQ1DEqUzjP4a0sclsboaO0fWCjSJRJzX5-LKpPLjyXX3aoVq3UTjmZljxL2WJeGoqCxhR_ORj5Th6BJZhc3kyxQG9PjWM25zwfOMmg-KJWq7Xr2vQNKMqqJgScXfO_Idw36igU?key=R0TvEmvYTDhT7oMvhqdyTQ",
+     "https://i.imgur.com/GPeLLRX.jpeg",
+     "https://i.imgur.com/O45Cj3R.jpeg",
+     "https://i.imgur.com/kywDGrF.jpeg",
+     "https://i.imgur.com/BR54z2C.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588316/",
+    "post_id": 11588316,
+    "author": "активити",
+    "posted": "2026-10-04T22:31:51+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/YTVmkDRp/1.png",
+     "https://i.ibb.co/DP4KSZfV/2.png",
+     "https://i.ibb.co/GQTBvLWQ/3.png",
+     "https://i.ibb.co/DfCDm0PR/4.png",
+     "https://i.ibb.co/RFvMtd6/5.png",
+     "https://i.ibb.co/Kz6rDzcV/7.png",
+     "https://i.ibb.co/nq6v6vd1/8.png",
+     "https://i.ibb.co/mCVk7kqL/9.png",
+     "https://i.ibb.co/whdGkJRV/10.png",
+     "https://i.ibb.co/FL7kfj34/12x.png",
+     "https://i.ibb.co/Y4FGzxhm/22x.png",
+     "https://i.ibb.co/zWjhmyRX/32x.png",
+     "https://i.ibb.co/KjsBKZxc/42x.png",
+     "https://i.ibb.co/1kntfH0/52x.png",
+     "https://i.ibb.co/Y3BJFJw/sang-3.png",
+     "https://i.ibb.co/X7ySmdL/sangg2.png",
+     "https://i.ibb.co/jzLNrC1/4.png",
+     "https://i.ibb.co/5RQ1zZj/sang-1.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11589764/",
+    "post_id": 11589764,
+    "author": "активити",
+    "posted": "2026-10-05T03:46:51+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/29xXfTF/2025-09-17-152424.png",
+     "https://i.ibb.co/7N8jC01M/2025-09-17-151245-2.png",
+     "https://i.ibb.co/n5VH2DF/2025-09-17-152337-2.png",
+     "https://i.ibb.co/Lhd2njTs/2025-09-17-152055-2.png",
+     "https://i.ibb.co/9Hq6wWrn/2025-09-17-152126-2.png",
+     "https://i.ibb.co/8qqXfKB/2025-09-17-152037-2.png",
+     "https://i.ibb.co/twW2MP86/2025-09-17-151826-2.png",
+     "https://i.ibb.co/rRX2d3sN/2025-09-17-151650-2.png",
+     "https://i.ibb.co/HLcfWxvL/2025-09-17-151311-2.png",
+     "https://i.ibb.co/qrbMwZK/paleto-lscsd-4.png",
+     "https://i.ibb.co/gj9kmSV/paleto-lscsd-1.png",
+     "https://i.ibb.co/x1SbvM0/paleto-lscsd-3.png",
+     "https://i.ibb.co/MDQkDjM/paleto-lscsd-2.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11591992/",
+    "post_id": 11591992,
+    "author": "активити",
+    "posted": "2026-10-05T17:22:19+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/gLcVNCPX/image.png",
+     "https://i.ibb.co/fd2j5Nrr/image.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11610383/",
+    "post_id": 11610383,
+    "author": "активити",
+    "posted": "2026-10-09T17:37:56+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.postimg.cc/PJz5Q8RN/image.png",
+     "https://i.postimg.cc/NjPfDtpg/image.png",
+     "https://i.postimg.cc/NMRsQHYr/image.png",
+     "https://i.postimg.cc/Hn2Ty1rn/image.png",
+     "https://i.postimg.cc/vHYYdTK9/image.png",
+     "https://i.postimg.cc/XvC3gCrx/image.png",
+     "https://i.postimg.cc/fL7NGQj1/image.png",
+     "https://i.postimg.cc/y8JzVZyz/image.png",
+     "https://i.postimg.cc/2yjPgb5Z/image.png"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3663007",
+  "kind": "law",
+  "title": "Закон \"О деятельности Секретной Службы Соединенных Штатов Америки в штате San-Andreas\"",
+  "short": "Закон о Секретной службе",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-deyatel-nosti-sekretnoi-sluzhby-soyedinennykh-shtatov-ameriki-v-shtate-san-andreas.3663007/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-04T23:00:55+0300",
+  "last_edit": "2026-10-14T10:16:37+0300",
+  "status": "active",
+  "text_chars": 25531,
+  "articles": 19,
+  "hash": "cecf525c35c474cad71962c66a9bcee37df00320",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588505/",
+    "post_id": 11588505,
+    "author": "активити",
+    "posted": "2026-10-04T23:00:55+0300",
+    "last_edit": "2026-10-14T10:16:37+0300",
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3662984",
+  "kind": "law",
+  "title": "Закон \"Об адвокатской деятельности и адвокатуре в Штате San-Andreas\"",
+  "short": "ЗАДА",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-ob-advokat-skoi-deyatel-nosti-i-advokature-v-shtate-san-andreas.3662984/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-04T22:52:19+0300",
+  "last_edit": "2026-10-04T22:52:19+0300",
+  "status": "active",
+  "text_chars": 30993,
+  "articles": 20,
+  "hash": "7cb0a2a144a6bed765c4eb757949d50428e40cbe",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588446/",
+    "post_id": 11588446,
+    "author": "активити",
+    "posted": "2026-10-04T22:52:19+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3662977",
+  "kind": "law",
+  "title": "Закон \"О Национальной Гвардии штата Сан-Андреас\"",
+  "short": "Закон о Нацгвардии",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-natsional-noi-gvardii-shtata-san-andreas.3662977/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "активити",
+  "posted": "2026-10-04T22:46:50+0300",
+  "last_edit": "2026-10-23T14:28:36+0300",
+  "status": "active",
+  "text_chars": 27769,
+  "articles": 31,
+  "hash": "df06dab7296c2615d6f56175f74aab33d4c1ddbf",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588414/",
+    "post_id": 11588414,
+    "author": "активити",
+    "posted": "2026-10-04T22:46:50+0300",
+    "last_edit": "2026-10-23T14:28:36+0300",
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3569103",
+  "kind": "law",
+  "title": "Закон \"О Государственных наградах штата San-Andreas\"",
+  "short": "Закон о наградах",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-gosudarstvennykh-nagradakh-shtata-san-andreas.3569103/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Martin Hasler",
+  "posted": "2026-08-18T00:04:44+0300",
+  "last_edit": "2026-08-18T00:04:44+0300",
+  "status": "active",
+  "text_chars": 7984,
+  "articles": 10,
+  "hash": "32def41ae7af62b685eb8fce128e315a93d0c52f",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11298932/",
+    "post_id": 11298932,
+    "author": "Martin Hasler",
+    "posted": "2026-08-18T00:04:44+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/duRjE.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3569062",
+  "kind": "law",
+  "title": "Закон «О Федеральном Расследовательском Бюро»",
+  "short": "ЗФРБ",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-federal-nom-rassledovatel-skom-byuro.3569062/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Martin Hasler",
+  "posted": "2026-08-17T23:53:23+0300",
+  "last_edit": "2026-11-17T05:53:22+0300",
+  "status": "active",
+  "text_chars": 44502,
+  "articles": 34,
+  "hash": "fb20e1d84c3d8761b1d79c4623430abe3bc6b0eb",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11298862/",
+    "post_id": 11298862,
+    "author": "Martin Hasler",
+    "posted": "2026-08-17T23:53:23+0300",
+    "last_edit": "2026-11-17T05:53:22+0300",
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3567555",
+  "kind": "law",
+  "title": "Закон “О деятельности региональных правоохранительных органов”",
+  "short": "Закон о РПО",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-deyatel-nosti-regional-nykh-pravookhranitel-nykh-organov.3567555/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Martin Hasler",
+  "posted": "2026-08-17T14:56:40+0300",
+  "last_edit": "2026-10-04T22:58:26+0300",
+  "status": "active",
+  "text_chars": 37304,
+  "articles": 37,
+  "hash": "11dbf0ca59d904c85cb42d36cacd5cc4fca8c8dc",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11293962/",
+    "post_id": 11293962,
+    "author": "Martin Hasler",
+    "posted": "2026-08-17T14:56:40+0300",
+    "last_edit": "2026-10-04T22:58:26+0300",
+    "images": [
+     "https://s.fotora.ru/54d23621e2cf1d9a.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3268441",
+  "kind": "law",
+  "title": "Закон \"Об охоте и рыбалке на территории штата San-Andreas\"",
+  "short": "Закон об охоте и рыбалке",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-ob-okhote-i-rybalke-na-territorii-shtata-san-andreas.3268441/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Martin Hasler",
+  "posted": "2026-05-21T23:18:31+0300",
+  "last_edit": "2026-08-18T00:00:20+0300",
+  "status": "active",
+  "text_chars": 9800,
+  "articles": 31,
+  "hash": "5e06acdee4845e97bdbe2a4d2e3c54c268515f02",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/10258125/",
+    "post_id": 10258125,
+    "author": "Martin Hasler",
+    "posted": "2026-05-21T23:18:31+0300",
+    "last_edit": "2026-08-18T00:00:20+0300",
+    "images": [
+     "https://i.imgur.com/4RGhlKr.png",
+     "https://i.imgur.com/eKYxEXh.png",
+     "https://i.yapx.ru/drqMa.png",
+     "https://s.fotora.ru/94f55a76e49b1699.png",
+     "https://s.fotora.ru/48251ae0960ef4cf.png",
+     "https://s.fotora.ru/d090543c652617fa.png",
+     "https://s.fotora.ru/423c2ab1a721dc60.png",
+     "https://i.yapx.ru/duRjE.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-3263670",
+  "kind": "law",
+  "title": "Закон \"О средствах массовой информации\" штата San-Andreas",
+  "short": "Закон о СМИ",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-sredstvakh-massovoi-informatsii-shtata-san-andreas.3263670/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Martin Hasler",
+  "posted": "2026-05-20T13:09:52+0300",
+  "last_edit": "2026-08-18T00:02:46+0300",
+  "status": "active",
+  "text_chars": 17836,
+  "articles": 14,
+  "hash": "19ac9e6b0f04f1e26a6f4e92c1f29f51881d3a60",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/10242692/",
+    "post_id": 10242692,
+    "author": "Martin Hasler",
+    "posted": "2026-05-20T13:09:52+0300",
+    "last_edit": "2026-08-18T00:02:46+0300",
+    "images": [
+     "https://i.yapx.ru/duRjE.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "law-2737537",
+  "kind": "law",
+  "title": "Закон \"Об оперативно-розыскной деятельности\"",
+  "short": "Закон об ОРД",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-ob-operativno-rozysknoi-deyatel-nosti.2737537/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Yare Fiend",
+  "posted": "2025-12-19T01:49:33+0300",
+  "last_edit": "2026-08-25T10:51:08+0300",
+  "status": "active",
+  "text_chars": 18725,
+  "articles": 16,
+  "hash": "73b9f168389f4a917ded0b495b9b0e5b8e8fb213",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "law-2737531",
+  "kind": "law",
+  "title": "Закон \"О противодействии терроризму\"",
+  "short": "Закон о терроризме",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-protivodeistvii-terrorizmu.2737531/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Yare Fiend",
+  "posted": "2025-12-19T01:47:05+0300",
+  "last_edit": "2025-12-19T01:47:05+0300",
+  "status": "active",
+  "text_chars": 22036,
+  "articles": 17,
+  "hash": "b2a879297a936f998197e8f8aeb1ad7e78295e55",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "law-2737529",
+  "kind": "law",
+  "title": "Закон \"О политических партиях на территории штата San-Andreas\"",
+  "short": "Закон о партиях",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-politicheskikh-partiyakh-na-territorii-shtata-san-andreas.2737529/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Yare Fiend",
+  "posted": "2025-12-19T01:46:46+0300",
+  "last_edit": "2026-04-10T01:02:27+0300",
+  "status": "active",
+  "text_chars": 24402,
+  "articles": 36,
+  "hash": "805560f5b03bea3b0daf2b84c7a2034d0807e5da",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "law-2737523",
+  "kind": "law",
+  "title": "Закон \"О государственной тайне в Штате San-Andreas\"",
+  "short": "Закон о гостайне",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-gosudarstvennoi-taine-v-shtate-san-andreas.2737523/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Yare Fiend",
+  "posted": "2025-12-19T01:42:59+0300",
+  "last_edit": "2026-09-04T18:53:22+0300",
+  "status": "active",
+  "text_chars": 3846,
+  "articles": 5,
+  "hash": "1abebd19c3abc5b1283715c3a290ef12cf502691",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "law-2737521",
+  "kind": "law",
+  "title": "Закон \"О собраниях, митингах и публичных мероприятиях\"",
+  "short": "Закон о митингах",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-sobraniyakh-mitingakh-i-publichnykh-meropriyatiyakh.2737521/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Yare Fiend",
+  "posted": "2025-12-19T01:41:26+0300",
+  "last_edit": "2025-12-19T01:41:26+0300",
+  "status": "active",
+  "text_chars": 19189,
+  "articles": 13,
+  "hash": "e46e08d3670f441c0c972a1c7bcbb3376fc43f23",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "law-2737516",
+  "kind": "law",
+  "title": "Закон \"О предпринимательской деятельности в штате San-Andreas\"",
+  "short": "Закон о предпринимательстве",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-predprinimatel-skoi-deyatel-nosti-v-shtate-san-andreas.2737516/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Yare Fiend",
+  "posted": "2025-12-19T01:41:02+0300",
+  "last_edit": "2026-09-04T18:54:06+0300",
+  "status": "active",
+  "text_chars": 25782,
+  "articles": 30,
+  "hash": "990200f702b06992f8ee421309581939f6c56f66",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "law-2737494",
+  "kind": "law",
+  "title": "Закон \"О чрезвычайном и военном положении\"",
+  "short": "Закон о ЧП и военном положении",
+  "url": "https://forum.majestic-rp.ru/threads/zakon-o-chrezvychainom-i-voyennom-polozhenii.2737494/",
+  "section": "Законодательная база",
+  "section_url": "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1338/",
+  "author": "Yare Fiend",
+  "posted": "2025-12-19T01:25:22+0300",
+  "last_edit": "2025-12-19T01:25:22+0300",
+  "status": "active",
+  "text_chars": 4657,
+  "articles": 26,
+  "hash": "14477359c2e528fe1356228f73bef31a229fb943",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/8581152/",
+    "post_id": 8581152,
+    "author": "Yare Fiend",
+    "posted": "2025-12-19T01:25:22+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/osr9x61.png",
+     "https://i.imgur.com/osr9x61.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "decree-3659503",
+  "kind": "decree",
+  "title": "[АРХИВ] Офис Главы Департамента Муниципальных Образований",
+  "short": "[АРХИВ] Офис Главы Департамента Муниципальных Образований",
+  "url": "https://forum.majestic-rp.ru/threads/arkhiv-ofis-glavy-departamenta-munitsipal-nykh-obrazovanii.3659503/",
+  "section": "Указы губернатора",
+  "section_url": "https://forum.majestic-rp.ru/forums/ukazy-gubernatora.1342/",
+  "author": "активити",
+  "posted": "2026-10-03T02:09:52+0300",
+  "last_edit": "2026-10-07T00:06:40+0300",
+  "status": "image_only",
+  "text_chars": 296,
+  "articles": 0,
+  "hash": "0e34d654f9a9457d738f0c7b88a868725f0b98e9",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11598912/",
+    "post_id": 11598912,
+    "author": "Ivo Avangard",
+    "posted": "2026-10-07T00:06:40+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eRNFH.jpg"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11598912/",
+    "reason": "удалена с хостинга"
+   }
+  ]
+ },
+ {
+  "id": "decree-3659507",
+  "kind": "decree",
+  "title": "[АРХИВ] Офис Главы Департамента Национальной Безопасности",
+  "short": "[АРХИВ] Офис Главы Департамента Национальной Безопасности",
+  "url": "https://forum.majestic-rp.ru/threads/arkhiv-ofis-glavy-departamenta-natsional-noi-bezopasnosti.3659507/",
+  "section": "Указы губернатора",
+  "section_url": "https://forum.majestic-rp.ru/forums/ukazy-gubernatora.1342/",
+  "author": "активити",
+  "posted": "2026-10-03T02:11:20+0300",
+  "last_edit": "2026-10-05T22:06:49+0300",
+  "status": "active",
+  "text_chars": 2410,
+  "articles": 11,
+  "hash": "db786abaf752c632326057d04d8a3a258da2fa6e",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11581134/",
+    "post_id": 11581134,
+    "author": "Simocnhik32",
+    "posted": "2026-10-03T19:04:49+0300",
+    "last_edit": null,
+    "images": [
+     "https://images-ext-1.discordapp.net/external/5KKL-YgWGTf51gyK8QYl9q4FR9CPG-xq9bFbiaba-Ww/https/i.yapx.ru/eQiJH.jpg?format=webp&width=234&height=320"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11581157/",
+    "post_id": 11581157,
+    "author": "Simocnhik32",
+    "posted": "2026-10-03T19:08:35+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/1AX65Kq31k3Erq3fFnsKRKbTCarIykI1.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11581359/",
+    "post_id": 11581359,
+    "author": "Koto Miyamoto",
+    "posted": "2026-10-03T19:44:45+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/R1ZBwXDv9jrzi7Cv1JJdGmqjtioVITTP.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11581134/",
+    "reason": "удалена с хостинга"
+   }
+  ]
+ },
+ {
+  "id": "decree-3659476",
+  "kind": "decree",
+  "title": "[АРХИВ] Офис Губернатора штата San-Andreas",
+  "short": "[АРХИВ] Офис Губернатора штата San-Andreas",
+  "url": "https://forum.majestic-rp.ru/threads/arkhiv-ofis-gubernatora-shtata-san-andreas.3659476/",
+  "section": "Указы губернатора",
+  "section_url": "https://forum.majestic-rp.ru/forums/ukazy-gubernatora.1342/",
+  "author": "активити",
+  "posted": "2026-10-03T01:49:16+0300",
+  "last_edit": "2026-10-05T18:48:59+0300",
+  "status": "active",
+  "text_chars": 1819,
+  "articles": 14,
+  "hash": "8b1d910c0c51ccf7c4bcedda98db1769d14ccc7d",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11578070/",
+    "post_id": 11578070,
+    "author": "активити",
+    "posted": "2026-10-03T01:49:16+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/YRWKE.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11578132/",
+    "post_id": 11578132,
+    "author": "активити",
+    "posted": "2026-10-03T02:05:32+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/89a372cbd507928d.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11580150/",
+    "post_id": 11580150,
+    "author": "активити",
+    "posted": "2026-10-03T15:53:36+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/bbeb57d11069a55c.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11583643/",
+    "post_id": 11583643,
+    "author": "активити",
+    "posted": "2026-10-04T03:01:24+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/c126e4724ffc19af.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11587699/",
+    "post_id": 11587699,
+    "author": "активити",
+    "posted": "2026-10-04T21:05:47+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/ff985728a2ff7173.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588773/",
+    "post_id": 11588773,
+    "author": "активити",
+    "posted": "2026-10-04T23:32:49+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/5bea5d76fb4a080b.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588880/",
+    "post_id": 11588880,
+    "author": "активити",
+    "posted": "2026-10-04T23:46:14+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/5bea5d76fb4a080b.png",
+     "https://cdn.docossum.com/documents/OHGgrpb9pAoX65cgydNSouilo1KjZEay.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11592239/",
+    "post_id": 11592239,
+    "author": "активити",
+    "posted": "2026-10-05T18:20:43+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/a75b20a55171e38a.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11592422/",
+    "post_id": 11592422,
+    "author": "активити",
+    "posted": "2026-10-05T18:48:59+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/3f81affd7c53800b.png"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11578132/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11580150/",
+    "reason": "не открывается"
+   }
+  ]
+ },
+ {
+  "id": "decree-3659499",
+  "kind": "decree",
+  "title": "[АРХИВ] Офис Главы Департамента Культуры",
+  "short": "[АРХИВ] Офис Главы Департамента Культуры",
+  "url": "https://forum.majestic-rp.ru/threads/arkhiv-ofis-glavy-departamenta-kul-tury.3659499/",
+  "section": "Указы губернатора",
+  "section_url": "https://forum.majestic-rp.ru/forums/ukazy-gubernatora.1342/",
+  "author": "активити",
+  "posted": "2026-10-03T02:08:16+0300",
+  "last_edit": "2026-10-04T20:02:46+0300",
+  "status": "partly_images",
+  "text_chars": 2167,
+  "articles": 2,
+  "hash": "947e3ebecad734e92bae18d97801a3f856a23805",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11578138/",
+    "post_id": 11578138,
+    "author": "активити",
+    "posted": "2026-10-03T02:08:16+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/YRWKE.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11580259/",
+    "post_id": 11580259,
+    "author": "miaomiao",
+    "posted": "2026-10-03T16:16:48+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eQfHo.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11580279/",
+    "post_id": 11580279,
+    "author": "miaomiao",
+    "posted": "2026-10-03T16:22:46+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eQfLz.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11580690/",
+    "post_id": 11580690,
+    "author": "miaomiao",
+    "posted": "2026-10-03T17:37:38+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eQgC4.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11585175/",
+    "post_id": 11585175,
+    "author": "miaomiao",
+    "posted": "2026-10-04T14:06:27+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eQuye.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11585680/",
+    "post_id": 11585680,
+    "author": "miaomiao",
+    "posted": "2026-10-04T15:35:24+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eQvoL.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11587020/",
+    "post_id": 11587020,
+    "author": "miaomiao",
+    "posted": "2026-10-04T19:33:38+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eQzji.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11587220/",
+    "post_id": 11587220,
+    "author": "miaomiao",
+    "posted": "2026-10-04T20:02:46+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eQzkV.png"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11580259/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11580279/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11580690/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11585175/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11585680/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11587020/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11587220/",
+    "reason": "удалена с хостинга"
+   }
+  ]
+ },
+ {
+  "id": "decree-3659479",
+  "kind": "decree",
+  "title": "[АРХИВ] Офис Вице-Губернатора штата San-Andreas",
+  "short": "[АРХИВ] Офис Вице-Губернатора штата San-Andreas",
+  "url": "https://forum.majestic-rp.ru/threads/arkhiv-ofis-vitse-gubernatora-shtata-san-andreas.3659479/",
+  "section": "Указы губернатора",
+  "section_url": "https://forum.majestic-rp.ru/forums/ukazy-gubernatora.1342/",
+  "author": "активити",
+  "posted": "2026-10-03T01:50:21+0300",
+  "last_edit": "2026-10-03T23:59:30+0300",
+  "status": "active",
+  "text_chars": 1573,
+  "articles": 2,
+  "hash": "940363e059b5788c981a528bca2e981399efa76c",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11578075/",
+    "post_id": 11578075,
+    "author": "активити",
+    "posted": "2026-10-03T01:50:21+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/XfvBK.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11582855/",
+    "post_id": 11582855,
+    "author": "Martin Hasler",
+    "posted": "2026-10-03T23:59:30+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eQn7n.png"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "decree-3659498",
+  "kind": "decree",
+  "title": "[АРХИВ] Офис Государственного Казначея",
+  "short": "[АРХИВ] Офис Государственного Казначея",
+  "url": "https://forum.majestic-rp.ru/threads/arkhiv-ofis-gosudarstvennogo-kaznacheya.3659498/",
+  "section": "Указы губернатора",
+  "section_url": "https://forum.majestic-rp.ru/forums/ukazy-gubernatora.1342/",
+  "author": "активити",
+  "posted": "2026-10-03T02:06:51+0300",
+  "last_edit": "2026-10-03T02:06:51+0300",
+  "status": "active",
+  "text_chars": 1140,
+  "articles": 1,
+  "hash": "601e4ef910531b744d10c2ece0ac1f8b027a0b83",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11578136/",
+    "post_id": 11578136,
+    "author": "активити",
+    "posted": "2026-10-03T02:06:51+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.postimg.cc/PxcLnGnR/GOVERMENT.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "decree-3659467",
+  "kind": "decree",
+  "title": "[АРХИВ] Адвокатские запросы коллегии адвокатов штата Сан-Андреас",
+  "short": "[АРХИВ] Адвокатские запросы коллегии адвокатов штата Сан-Андреас",
+  "url": "https://forum.majestic-rp.ru/threads/arkhiv-advokat-skiye-zaprosy-kollegii-advokatov-shtata-san-andreas.3659467/",
+  "section": "Указы губернатора",
+  "section_url": "https://forum.majestic-rp.ru/forums/ukazy-gubernatora.1342/",
+  "author": "активити",
+  "posted": "2026-10-03T01:40:05+0300",
+  "last_edit": "2026-10-05T20:03:01+0300",
+  "status": "active",
+  "text_chars": 823,
+  "articles": 3,
+  "hash": "c97f49d47cf8074cf150160b708a7ee5a8b7d79d",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11578048/",
+    "post_id": 11578048,
+    "author": "активити",
+    "posted": "2026-10-03T01:40:05+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/sIhW9BZ.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11586861/",
+    "post_id": 11586861,
+    "author": "ForumMonster007",
+    "posted": "2026-10-04T19:08:04+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/IE9YJt8zBcOOom9JZDvgibMDSuHOOKou.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11592697/",
+    "post_id": 11592697,
+    "author": "Deshel",
+    "posted": "2026-10-05T19:52:24+0300",
+    "last_edit": "2026-10-05T20:03:01+0300",
+    "images": [
+     "https://cdn.docossum.com/documents/cyz7Ykxu1J7GRasg4TJMtV2WvSHkPLQt.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "decree-3659481",
+  "kind": "decree",
+  "title": "[АРХИВ] Офис Администрации Губернатора штата San-Andreas",
+  "short": "[АРХИВ] Офис Администрации Губернатора штата San-Andreas",
+  "url": "https://forum.majestic-rp.ru/threads/arkhiv-ofis-administratsii-gubernatora-shtata-san-andreas.3659481/",
+  "section": "Указы губернатора",
+  "section_url": "https://forum.majestic-rp.ru/forums/ukazy-gubernatora.1342/",
+  "author": "активити",
+  "posted": "2026-10-03T01:51:42+0300",
+  "last_edit": "2026-10-04T23:09:11+0300",
+  "status": "image_only",
+  "text_chars": 271,
+  "articles": 0,
+  "hash": "5b5cb0b2e7ffc3a4fd8050b5f4e91289799ecae3",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11587639/",
+    "post_id": 11587639,
+    "author": ".lirphy",
+    "posted": "2026-10-04T20:55:40+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/a6f666090fb6d19a.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588563/",
+    "post_id": 11588563,
+    "author": ".lirphy",
+    "posted": "2026-10-04T23:09:11+0300",
+    "last_edit": null,
+    "images": [
+     "https://s.fotora.ru/680025d3daafb741.png"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11587639/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11588563/",
+    "reason": "удалена с хостинга"
+   }
+  ]
+ },
+ {
+  "id": "decree-3659465",
+  "kind": "decree",
+  "title": "[АРХИВ] Офис Главы коллегии адвокатов штата Сан-Андреас",
+  "short": "[АРХИВ] Офис Главы коллегии адвокатов штата Сан-Андреас",
+  "url": "https://forum.majestic-rp.ru/threads/arkhiv-ofis-glavy-kollegii-advokatov-shtata-san-andreas.3659465/",
+  "section": "Указы губернатора",
+  "section_url": "https://forum.majestic-rp.ru/forums/ukazy-gubernatora.1342/",
+  "author": "активити",
+  "posted": "2026-10-03T01:39:06+0300",
+  "last_edit": "2026-10-03T01:39:06+0300",
+  "status": "active",
+  "text_chars": 814,
+  "articles": 1,
+  "hash": "77a824f0f9c82a6131e7ca4cdb00afae82a56746",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11578044/",
+    "post_id": 11578044,
+    "author": "активити",
+    "posted": "2026-10-03T01:39:06+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/sIhW9BZ.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "government-3743465",
+  "kind": "government",
+  "title": "Единый реестр штата San-Andreas",
+  "short": "Единый реестр штата San-Andreas",
+  "url": "https://forum.majestic-rp.ru/threads/yedinyi-reyestr-shtata-san-andreas.3743465/",
+  "section": "Government",
+  "section_url": "https://forum.majestic-rp.ru/forums/government.1337/",
+  "author": "BRIGADIRUS",
+  "posted": "2026-11-22T00:40:36+0300",
+  "last_edit": "2026-11-22T00:40:36+0300",
+  "status": "active",
+  "text_chars": 641,
+  "articles": 6,
+  "hash": "6760b3e1db4e80dce2fd612f1461c94ff888bad2",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "government-3742356",
+  "kind": "government",
+  "title": "Устав правительства штата San-Andreas",
+  "short": "Устав правительства штата San-Andreas",
+  "url": "https://forum.majestic-rp.ru/threads/ustav-pravitel-stva-shtata-san-andreas.3742356/",
+  "section": "Government",
+  "section_url": "https://forum.majestic-rp.ru/forums/government.1337/",
+  "author": "BRIGADIRUS",
+  "posted": "2026-11-21T14:41:33+0300",
+  "last_edit": "2026-11-21T14:41:33+0300",
+  "status": "active",
+  "text_chars": 19743,
+  "articles": 13,
+  "hash": "24740a48b7055428d609d6bdeafe42336a08a723",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "government-2737607",
+  "kind": "government",
+  "title": "GOV | Реестр договоров на оказание юридической помощи физическим и юридическим лицам",
+  "short": "GOV | Реестр договоров на оказание юридической помощи физическим и юридическим лицам",
+  "url": "https://forum.majestic-rp.ru/threads/gov-reyestr-dogovorov-na-okazaniye-yuridicheskoi-pomoshchi-fizicheskim-i-yuridicheskim-litsam.2737607/",
+  "section": "Government",
+  "section_url": "https://forum.majestic-rp.ru/forums/government.1337/",
+  "author": "Yare Fiend",
+  "posted": "2025-12-19T02:36:27+0300",
+  "last_edit": "2025-12-19T02:36:27+0300",
+  "status": "active",
+  "text_chars": 453,
+  "articles": 1,
+  "hash": "cd4b30c7e4238b8901d8b5bac44249e623476c15",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "government-3752004",
+  "kind": "government",
+  "title": "Устав Офиса Генерального Прокурора",
+  "short": "КЗ о прокуратуре",
+  "url": "https://forum.majestic-rp.ru/threads/ustav-ofisa-general-nogo-prokurora.3752004/",
+  "section": "Министерство Юстиции",
+  "section_url": "https://forum.majestic-rp.ru/forums/ministerstvo-yustitsii.1352/",
+  "author": "munchen",
+  "posted": "2026-12-12T02:04:20+0300",
+  "last_edit": "2026-12-12T02:11:44+0300",
+  "status": "active",
+  "text_chars": 39038,
+  "articles": 59,
+  "hash": "c412edd274a1651a155049efd469862bf1560a54",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11870004/",
+    "post_id": 11870004,
+    "author": "munchen",
+    "posted": "2026-12-12T02:11:44+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/YTyLSDQ.png"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "government-3750376",
+  "kind": "government",
+  "title": "Government | Регламент проведения прокурорских проверок",
+  "short": "Government | Регламент проведения прокурорских проверок",
+  "url": "https://forum.majestic-rp.ru/threads/government-reglament-provedeniya-prokurorskikh-proverok.3750376/",
+  "section": "Министерство Юстиции",
+  "section_url": "https://forum.majestic-rp.ru/forums/ministerstvo-yustitsii.1352/",
+  "author": "k1maru",
+  "posted": "2026-11-28T21:30:11+0300",
+  "last_edit": "2026-12-01T15:49:39+0300",
+  "status": "active",
+  "text_chars": 9098,
+  "articles": 44,
+  "hash": "62d834eed0741e847956d0523be8bfc5f93dd073",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11858138/",
+    "post_id": 11858138,
+    "author": "k1maru",
+    "posted": "2026-11-28T21:30:11+0300",
+    "last_edit": "2026-12-01T15:49:39+0300",
+    "images": [
+     "https://i.ibb.co/F81LQsH/Remove-bg-ai-1715692413490.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "government-3703934",
+  "kind": "government",
+  "title": "Положение о порядке присвоения классных чинов прокурорским работникам офиса Генерального прокурора штата Сан-Андреас",
+  "short": "КЗ о прокуратуре",
+  "url": "https://forum.majestic-rp.ru/threads/polozheniye-o-poryadke-prisvoyeniya-klassnykh-chinov-prokurorskim-rabotnikam-ofisa-general-nogo-prokurora-shtata-san-andreas.3703934/",
+  "section": "Министерство Юстиции",
+  "section_url": "https://forum.majestic-rp.ru/forums/ministerstvo-yustitsii.1352/",
+  "author": "Otto Lindemann",
+  "posted": "2026-10-28T23:03:40+0300",
+  "last_edit": "2026-10-28T23:03:40+0300",
+  "status": "active",
+  "text_chars": 4327,
+  "articles": 17,
+  "hash": "f33f7f21795181ed89ae2b69b68bf007286f1d5f",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "charter-3753598",
+  "kind": "charter",
+  "title": "Устав Los Santos Police Department",
+  "short": "Устав Los Santos Police Department",
+  "url": "https://forum.majestic-rp.ru/threads/ustav-los-santos-police-department.3753598/",
+  "section": "Los-Santos Police Department",
+  "section_url": "https://forum.majestic-rp.ru/forums/los-santos-police-department.1334/",
+  "author": "Doni Black",
+  "posted": "2026-12-25T01:29:52+0300",
+  "last_edit": "2026-12-25T21:04:19+0300",
+  "status": "active",
+  "text_chars": 41713,
+  "articles": 135,
+  "hash": "5a61b040f838309ea465137a709644985316d761",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "charter-3751371",
+  "kind": "charter",
+  "title": "Los Santos Police Department | Документация",
+  "short": "Los Santos Police Department | Документация",
+  "url": "https://forum.majestic-rp.ru/threads/los-santos-police-department-dokumentatsiya.3751371/",
+  "section": "Los-Santos Police Department",
+  "section_url": "https://forum.majestic-rp.ru/forums/los-santos-police-department.1334/",
+  "author": "shiroichy",
+  "posted": "2026-12-06T19:50:11+0300",
+  "last_edit": "2026-12-06T19:50:11+0300",
+  "status": "active",
+  "text_chars": 311,
+  "articles": 1,
+  "hash": "893e2e3ae5175811de1c6653ef960948bc149a28",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11865102/",
+    "post_id": 11865102,
+    "author": "shiroichy",
+    "posted": "2026-12-06T19:50:11+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/BueVp8K.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "charter-3397007",
+  "kind": "charter",
+  "title": "EMS・Внутренний устав организации Emergency Medical Service",
+  "short": "EMS・Внутренний устав организации Emergency Medical Service",
+  "url": "https://forum.majestic-rp.ru/threads/ems-vnutrennii-ustav-organizatsii-emergency-medical-service.3397007/",
+  "section": "Emergency Medical Service",
+  "section_url": "https://forum.majestic-rp.ru/forums/emergency-medical-service.1335/",
+  "author": "foxel",
+  "posted": "2026-06-25T17:21:58+0300",
+  "last_edit": "2026-06-25T17:21:58+0300",
+  "status": "active",
+  "text_chars": 27073,
+  "articles": 101,
+  "hash": "abbc32afe27ffd07d5c764f3da9262235297a6d3",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "charter-3753839",
+  "kind": "charter",
+  "title": "Устав Sheriff Department",
+  "short": "Устав Sheriff Department",
+  "url": "https://forum.majestic-rp.ru/threads/ustav-sheriff-department.3753839/",
+  "section": "Sheriff Department",
+  "section_url": "https://forum.majestic-rp.ru/forums/sheriff-department.1336/",
+  "author": "Kostya Strong",
+  "posted": "2026-12-27T09:12:47+0300",
+  "last_edit": "2026-12-27T16:05:04+0300",
+  "status": "active",
+  "text_chars": 18206,
+  "articles": 98,
+  "hash": "d655b3f974f7fd4460856f92479de1dad0d9fba8",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884568/",
+    "post_id": 11884568,
+    "author": "Kostya Strong",
+    "posted": "2026-12-27T09:12:47+0300",
+    "last_edit": "2026-12-27T16:05:04+0300",
+    "images": [
+     "https://lh7-us.googleusercontent.com/J2-46ZFQd6uXi6uwEQ9tiU8Ff6TRhHzSuBkublv7yPFDpKLxtTp5eb2ireTPnrH5R7wAX9znI2NDHWN_TOTFFavf8J4U0h_2a0PuydYoxeJNdy8HabcRzBoIqGUP51qVLeyjgb_RB1eYTW9s9GiMGjw"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "charter-3713955",
+  "kind": "charter",
+  "title": "Документация IB",
+  "short": "Документация IB",
+  "url": "https://forum.majestic-rp.ru/threads/dokumentatsiya-ib.3713955/",
+  "section": "Federal Investigation Bureau",
+  "section_url": "https://forum.majestic-rp.ru/forums/federal-investigation-bureau.1370/",
+  "author": "neogta5rp",
+  "posted": "2026-11-03T02:46:45+0300",
+  "last_edit": "2026-12-27T04:20:55+0300",
+  "status": "active",
+  "text_chars": 402,
+  "articles": 51,
+  "hash": "99a67e66a496dee316753feb6c1f0e51366de236",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11740878/",
+    "post_id": 11740878,
+    "author": "neogta5rp",
+    "posted": "2026-11-03T02:46:45+0300",
+    "last_edit": null,
+    "images": [
+     "https://lh7-rt.googleusercontent.com/docsz/AD_4nXdAb8EbTwhf8rod-fgeUfaPVvqm2EjQHrichATQVJo0cybEgt9ar_nD2h7sAHqpmPhYIsbX4DTn3SrZkGdYq3BfIVanfN05LDNmUZvm0nya3w1bsAJy89x0jVkPVW7xmWrH_uP_6Q?key=0esLg5OCNWJwpzeRvmOlUQ"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11744842/",
+    "post_id": 11744842,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-03T23:13:23+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/pv0yTSMn/image.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11744849/",
+    "post_id": 11744849,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-03T23:14:26+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/MyLJbkpL/image.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11744860/",
+    "post_id": 11744860,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-03T23:16:00+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/YF0FPL96/image.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11760307/",
+    "post_id": 11760307,
+    "author": "4ikenMaknaGeTs",
+    "posted": "2026-11-06T21:39:15+0300",
+    "last_edit": "2026-11-06T23:04:36+0300",
+    "images": [
+     "https://i.ibb.co/0VrbQKB1/document-BD2215.jpg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11760818/",
+    "post_id": 11760818,
+    "author": "4ikenMaknaGeTs",
+    "posted": "2026-11-06T23:04:53+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/99cVGvT0/document-6768-F5.jpg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11775821/",
+    "post_id": 11775821,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-09T19:22:27+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/xzFbR51mtNN3QlJ5DUgi7g6yvQ2IRYi8.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11775909/",
+    "post_id": 11775909,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-09T19:46:13+0300",
+    "last_edit": "2026-11-09T20:52:40+0300",
+    "images": [
+     "https://i.ibb.co/ZzBmZXRV/document-D2454-A.jpg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11775979/",
+    "post_id": 11775979,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-09T20:07:22+0300",
+    "last_edit": "2026-11-09T20:50:19+0300",
+    "images": [
+     "https://cdn.docossum.com/documents/W1q177oLkOSwx0Y16m1qMTOPmPM4UrjY.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11783912/",
+    "post_id": 11783912,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-11T17:58:31+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/maTeyx0H8PGXoIJIJ63V3uQQ7uKodR5V.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11785475/",
+    "post_id": 11785475,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-11T22:43:25+0300",
+    "last_edit": "2026-11-11T23:46:00+0300",
+    "images": [
+     "https://cdn.docossum.com/documents/iKUsm4ML3XAIzASrfLeP5u75jktbbFUk.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11785494/",
+    "post_id": 11785494,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-11T22:45:58+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/vS6L4bgRAPFPqcdyOHZ9mOrWAF5VMLpi.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11785587/",
+    "post_id": 11785587,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-11T23:08:06+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/iM8kdonQzMSsasS63qS9sIsqJMOktv1N.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11790910/",
+    "post_id": 11790910,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-13T10:56:10+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/y5o5JJdeHj41w1q1jCM83QGjj8lfVArX.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11793188/",
+    "post_id": 11793188,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-13T20:30:34+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/sdcvxDs3RS4nHBf55aBujYaCA2Ppw0vm.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11808568/",
+    "post_id": 11808568,
+    "author": "GooD13",
+    "posted": "2026-11-16T19:53:08+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/9GqbmNNm8OOARcjnl56Cj40I0uabwPhS.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11808672/",
+    "post_id": 11808672,
+    "author": "GooD13",
+    "posted": "2026-11-16T20:12:10+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/4lMhSatFpnfnLyikfI8vHU9LB4YFbrx4.jpeg",
+     "https://cdn.docossum.com/documents/4lMhSatFpnfnLyikfI8vHU9LB4YFbrx4.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11814660/",
+    "post_id": 11814660,
+    "author": "GooD13",
+    "posted": "2026-11-18T02:06:57+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/hgrMyFusKsQNjgaK77Onz3MVZl6DZfdo.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11818788/",
+    "post_id": 11818788,
+    "author": "wispmajestic",
+    "posted": "2026-11-18T23:44:44+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/pXfi9l7DrS0HE1gSZAw623y8103lRt1l.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11819054/",
+    "post_id": 11819054,
+    "author": "wispmajestic",
+    "posted": "2026-11-19T00:58:58+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/CDWxMOTcMCDpeD44LFcfHxSIxKRyI0qb.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11820991/",
+    "post_id": 11820991,
+    "author": "активити",
+    "posted": "2026-11-19T16:41:23+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/YDKWKy01M4vA1wYIYPYRtFq1UZNmc2Pj.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11821043/",
+    "post_id": 11821043,
+    "author": "negovorii",
+    "posted": "2026-11-19T16:53:52+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1556433140606701629/1572972985571086567/image.png?ex=6b0050c0&is=6afeff40&hm=6e7441a5b9f18edef86c38b75b4f01e24204b0395a3916d2390611c26e93e44f&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11821166/",
+    "post_id": 11821166,
+    "author": "активити",
+    "posted": "2026-11-19T17:23:47+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/v3HZJRP4Y6xBqsjwp22sv4DWJdZhiwp7.jpeg",
+     "https://cdn.docossum.com/documents/nQJ8nLzm36HSoLaJfiTdJCFkROchRaFI.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11822243/",
+    "post_id": 11822243,
+    "author": "UZOR_DEVIANT",
+    "posted": "2026-11-19T21:12:46+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/nOMLOUp98DNlCfsctjfGByqYF0lL0sAU.jpeg",
+     "https://cdn.docossum.com/documents/ebIaNfQwJ25i94O9KcUvQ5jXM6fxKrDZ.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11825361/",
+    "post_id": 11825361,
+    "author": "Shadows Deposhvili",
+    "posted": "2026-11-20T16:19:32+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/bRPlNazxGUEmxJcTig8rwtf3B5hvpAgd.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11827734/",
+    "post_id": 11827734,
+    "author": "Wayne67",
+    "posted": "2026-11-20T23:52:04+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/ERQRqeZm9Bc2KsmOS6cM5kd4ZldK5Nn0.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11830772/",
+    "post_id": 11830772,
+    "author": "Ferny Deposhvili",
+    "posted": "2026-11-21T16:14:13+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1452695378905534514/1573687940834664628/image.png?ex=6b02ea9a&is=6b01991a&hm=4785df9d1d85dcd7cb484d102d27e9bf1a32ffd1ceae1a37ac17ae064dc67e6e&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11830923/",
+    "post_id": 11830923,
+    "author": "Arteekz",
+    "posted": "2026-11-21T16:58:35+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/20Sfc86R/document-3137-C8.jpg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11831001/",
+    "post_id": 11831001,
+    "author": "Arteekz",
+    "posted": "2026-11-21T17:16:32+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/clBM4kqaVVULy4Sb9u1WgasxOJK8ldFH.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11831082/",
+    "post_id": 11831082,
+    "author": "Ferny Deposhvili",
+    "posted": "2026-11-21T17:32:37+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/EoEd9eT.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11835957/",
+    "post_id": 11835957,
+    "author": "Deshel",
+    "posted": "2026-11-22T14:28:33+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/qxwE4jdjSfjXFg8G1nAPoKRol3EQvEma.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11835996/",
+    "post_id": 11835996,
+    "author": "UZOR_DEVIANT",
+    "posted": "2026-11-22T14:35:48+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/wJCYwbX2SvaZark2NuuQuoxY38iHwliU.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11836129/",
+    "post_id": 11836129,
+    "author": "Deshel",
+    "posted": "2026-11-22T14:59:40+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/85Rgw8dULj2U1WGxX4f8haOIJMu6wQLb.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11836501/",
+    "post_id": 11836501,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-11-22T16:15:03+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/UkxUQnJK5VQkFa6XgoBy5sOegzBckK9q.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11838384/",
+    "post_id": 11838384,
+    "author": "Arteekz",
+    "posted": "2026-11-22T21:32:11+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/kgVgp9cj/document-E8-ED13.jpg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11842831/",
+    "post_id": 11842831,
+    "author": "?Yuki?",
+    "posted": "2026-11-23T20:10:45+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/NgNk1WBg/image.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11842837/",
+    "post_id": 11842837,
+    "author": "?Yuki?",
+    "posted": "2026-11-23T20:11:46+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.ibb.co/gFDJBfsd/image.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11844329/",
+    "post_id": 11844329,
+    "author": "UZOR_DEVIANT",
+    "posted": "2026-11-24T01:18:06+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/ecCZk.jpg",
+     "https://i.yapx.ru/ecCZo.jpg",
+     "https://i.yapx.ru/ecCZv.jpg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11846899/",
+    "post_id": 11846899,
+    "author": "Makarovskiy13",
+    "posted": "2026-11-24T20:13:11+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/qnibidGULfLEHe4tlR99pueXYDieKT1L.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11857464/",
+    "post_id": 11857464,
+    "author": "Armando Jonas",
+    "posted": "2026-11-28T11:26:47+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/ez5HINKft6qlnnFFwRGUqJZU9IIJwpi8.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11857542/",
+    "post_id": 11857542,
+    "author": "Armando Jonas",
+    "posted": "2026-11-28T13:09:01+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/ecvzW.jpg",
+     "https://i.yapx.ru/ecv0Q.jpg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11858761/",
+    "post_id": 11858761,
+    "author": "Zevanando",
+    "posted": "2026-11-29T14:09:01+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/jQhy9svIV5Bekru2uVymhsHoaJbQYsKz.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11860524/",
+    "post_id": 11860524,
+    "author": "tonight/",
+    "posted": "2026-12-01T15:03:49+0300",
+    "last_edit": "2026-12-01T17:42:20+0300",
+    "images": [
+     "https://s.fotora.ru/8b5cb7794af8609a.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11860525/",
+    "post_id": 11860525,
+    "author": "tonight/",
+    "posted": "2026-12-01T15:06:00+0300",
+    "last_edit": "2026-12-01T17:41:32+0300",
+    "images": [
+     "https://cdn.docossum.com/documents/tPJulB3CUm5oQFGoJRCC7QRTd6mEbryM.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11861393/",
+    "post_id": 11861393,
+    "author": "Ferny Deposhvili",
+    "posted": "2026-12-02T17:02:26+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/U4RRBvE.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11861401/",
+    "post_id": 11861401,
+    "author": "Ferny Deposhvili",
+    "posted": "2026-12-02T17:11:52+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/QlREw0Z.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11863086/",
+    "post_id": 11863086,
+    "author": "artem Vetroff",
+    "posted": "2026-12-04T15:10:30+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578382269972750377/8EDB88A4-D0B7-4277-9A87-8629268F08EF.png?ex=6b13fe8a&is=6b12ad0a&hm=f212041de5c4cb41cfea8ef10a3dbf8a94435dde156b99327efb52c373c8bd62&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578382463414181959/690DC85A-8FB4-4970-ABB3-D85C7ADA5EDB.png?ex=6b13feb8&is=6b12ad38&hm=64743ae5d661262b9b5c091b07a89e39ca9b2d48aab5c169d079c2d3b4e22464&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578382463775015052/B7ECB9D8-970B-4620-A310-9A1D011EBE5A.png?ex=6b13feb8&is=6b12ad38&hm=2b238264aeb5cb8bcb197acfb725a16e96e1cab6d2180cf122d8c942f997e37a&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578382464127205446/A9472735-6554-4267-B143-D61561E7091B.png?ex=6b13feb8&is=6b12ad38&hm=e6695188e64da72048d2b54645492723f9936a38cff9cc0e5e359a25a495af00&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578382464471011440/B7BAA82D-36EC-4784-BC43-D6559B93CBC5.png?ex=6b13feb8&is=6b12ad38&hm=304cb8c93a73079e3659d4faba532c37e616a221fa81ad8f11352ae208170e4b&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11863341/",
+    "post_id": 11863341,
+    "author": "artem Vetroff",
+    "posted": "2026-12-04T19:23:24+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1460676951999250432/1578431998085693632/C83F1E1D-ACFB-4B2B-9928-7035061C5A87.png?ex=6b142cda&is=6b12db5a&hm=ace0844178f6075dd4af44cf67f5ffb0052ab4a0d18b3ab018c68cb595a7c6f3&",
+     "https://cdn.discordapp.com/attachments/1460676951999250432/1578431998752727071/01217FA9-F9E5-4698-917A-8F1C91A20F36.png?ex=6b142cda&is=6b12db5a&hm=5a3d590285d094946f887a43563989995d03a203478c1ac8308bcbc702fa3889&",
+     "https://cdn.discordapp.com/attachments/1460676951999250432/1578431999314493571/0390F8AE-FAC7-488B-B3C4-22C196603879.png?ex=6b142cda&is=6b12db5a&hm=5fd47733a7257d5a885d95855540b949281e6c2e623e5e772935a60809715d85&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11863405/",
+    "post_id": 11863405,
+    "author": "artem Vetroff",
+    "posted": "2026-12-04T20:33:11+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432576803311748/4AAC0B1C-C796-4BD1-9086-D82FFDB123F1.png?ex=6b142d64&is=6b12dbe4&hm=328b771cabe4ede70fc64086659d4ac2d4ac2e9f283b7eeb692d0d2f4924b413&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432577210032208/1B2B34DA-1D3B-4355-BF3D-0148FBCBE109.png?ex=6b142d64&is=6b12dbe4&hm=35ae5254aa149c220670c02ab907adadcea044349a299040e9a58fe8cf821bb1&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432577860280360/460C01E1-B257-4D03-A855-0F4172FC5B2C.png?ex=6b142d64&is=6b12dbe4&hm=6c38872162b1d8cd572a3c3ebef074b92c169df34e5d105ff115c61471264233&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432578455732274/E6953146-F38C-44D1-B81E-82987769560E.png?ex=6b142d64&is=6b12dbe4&hm=20c84446aa652f27e1ba4acd115f0a8499a09f93f8cf0a7a79c6e1e71623b466&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432579193933874/35FDAACF-B98F-4F92-8AFD-E5AFAE8D239E.png?ex=6b142d64&is=6b12dbe4&hm=bfde902eba9d8512c3c1173764cdd93e5a65acb65853579bf06174cad602a516&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432579818889317/6A1CCB17-08F7-4A07-9AC2-272D296D7BEC.png?ex=6b142d64&is=6b12dbe4&hm=1e71e55b61ef630c930e71aaeee4a7aecff37ee2ba464335c9509841749a7a95&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432580426928301/B8D930EF-6340-4AFE-BAA8-4F798EE99C5B.png?ex=6b142d65&is=6b12dbe5&hm=d7ee73e80b8f96c1a21f0e0a9e13597001da4c04999d8f143c5583a91fa05183&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432580875980961/F5677947-7D03-43C1-8DC8-ABF683B64C2B.png?ex=6b142d65&is=6b12dbe5&hm=37733a3f3e5ea0c168228f1c24d16e65b198c58a5a2e98aadcd5dd9a18623e68&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432697406066800/ACBCC4B3-93C6-4D13-A062-A59D989F899F.png?ex=6b142d80&is=6b12dc00&hm=cee17bdedcd3717b99b8765d06bf93628ca3a838d39743f3558a9b7ffe375874&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432697888669696/F859A3DA-273A-4963-8117-9CE664566723.png?ex=6b142d81&is=6b12dc01&hm=85828774cbd704feab9fe2b0dd0982042ddc2990b103d6b6b2240d01da3ae8cf&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432698350051519/64761EFA-E65D-4E8F-B678-FC393E632043.png?ex=6b142d81&is=6b12dc01&hm=469036857f2b14d23b6d4786d0d2df3c346cf4ca5b4f1b37168c2db8c2718030&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432698991509656/CD5D960B-DD6C-4D5B-9042-0E70E5056619.png?ex=6b142d81&is=6b12dc01&hm=7ce6a62375cc7d4bd8d04cff5be578af77c5da0d1bea01f032e87d2bf06d2735&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432575804809407/7BB57F38-3C70-4ACE-956E-85CB3CC63DD0.png?ex=6b142d63&is=6b12dbe3&hm=ee37c7fdf7ec52f937f06fbc078945affa3b24cb3fde57336cca2175e2eccce6&",
+     "https://cdn.discordapp.com/attachments/1321541060937125910/1578432576383885425/F8AF416E-5484-4D6E-B8EA-5AA7FF25B41A.png?ex=6b142d64&is=6b12dbe4&hm=1832ae57dbc4f1504317b1592df554c0573909032b67ca0c9762e067ac5f3478&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11863855/",
+    "post_id": 11863855,
+    "author": "Makarovskiy13",
+    "posted": "2026-12-05T13:26:43+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/dnxWSF1r2ciOazMEyByi1Cqa7QsRGKm8.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864313/",
+    "post_id": 11864313,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-12-05T21:41:59+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/PC0w8zc14bhqww3bfBrSGmQuveDWFdub.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864320/",
+    "post_id": 11864320,
+    "author": "GooD13",
+    "posted": "2026-12-05T21:55:40+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/dNwe6x2gcPEKfx7j9yfzZLTtxH34ZWHb.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864695/",
+    "post_id": 11864695,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-12-06T11:52:54+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/Htp8g1GKBjLBQjWnEM7PSAcE6ub16F8S.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864704/",
+    "post_id": 11864704,
+    "author": "Sultan_Kasymakhunov",
+    "posted": "2026-12-06T11:59:03+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/2nDUwWJGjy3VIDob8Rg6ZkhtHvIwwaFt.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864739/",
+    "post_id": 11864739,
+    "author": "GooD13",
+    "posted": "2026-12-06T12:56:42+0300",
+    "last_edit": "2026-12-06T13:09:19+0300",
+    "images": [
+     "https://cdn.docossum.com/documents/ocHu845U0V5AoAXBp6PZmGWefd2A5og8.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864748/",
+    "post_id": 11864748,
+    "author": "GooD13",
+    "posted": "2026-12-06T13:20:10+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/ODItg9GQGrqlRpzKWCserGq8tmkQYNRU.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11882036/",
+    "post_id": 11882036,
+    "author": "GasparovRust",
+    "posted": "2026-12-24T16:25:41+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1585358904156627036/1585360657644130375/document-37AB60.jpeg?ex=6b2e0a6b&is=6b2cb8eb&hm=d953801bafc44d773a700bf5f7a8cf9e4873bc8fb325a51a79d308ed692d3220&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11882827/",
+    "post_id": 11882827,
+    "author": "Rayz Fargo",
+    "posted": "2026-12-25T15:12:02+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1582120436429492306/1585993233228628068/3.png?ex=6b2faecd&is=6b2e5d4d&hm=3e9efbc09b1631b7e79c2a0bd956dfead4e66f6387e49482c4ed3ea0cf8f3f0e&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11883028/",
+    "post_id": 11883028,
+    "author": "Rayz Fargo",
+    "posted": "2026-12-25T18:27:35+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1582120436429492306/1586042471941410972/document-1FE6DC.jpeg?ex=6b2fdca8&is=6b2e8b28&hm=b889c2fcde19ab3ba2ed5ebaf87fc5522e708a10da2863aad88abdd8f1257237&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884191/",
+    "post_id": 11884191,
+    "author": "wispmajestic",
+    "posted": "2026-12-26T21:39:28+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/67RGYAT.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884289/",
+    "post_id": 11884289,
+    "author": "wispmajestic",
+    "posted": "2026-12-26T22:53:26+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/7WId7Qf.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884303/",
+    "post_id": 11884303,
+    "author": "Makarovskiy13",
+    "posted": "2026-12-26T23:02:22+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/n3rgitY8wZynZIMxpMrYlz84b3r2pdfC.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884539/",
+    "post_id": 11884539,
+    "author": "Rayz Fargo",
+    "posted": "2026-12-27T04:19:38+0300",
+    "last_edit": null,
+    "images": [
+     "https://media.discordapp.net/attachments/1586551774800777277/1586551775563878400/document-7F9820.jpeg?ex=6b31b6fc&is=6b30657c&hm=4e453d9ca5b037b5aefb5b79c2fca02df35abbad8aef1a3a051527bdef08646b&format=webp&width=561&height=768"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884540/",
+    "post_id": 11884540,
+    "author": "Rayz Fargo",
+    "posted": "2026-12-27T04:20:55+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1586551774800777277/1586552072889962608/6900bba2d8dd7ddd.png?ex=6b31b742&is=6b3065c2&hm=8b040edbcaf7b65f1d629d3d347acef6f865d196a76f36b3eeeafa2534904541&"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11821043/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11830772/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11844329/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11857542/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11860524/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11863086/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11863341/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11863405/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864695/",
+    "reason": "модель не прочитала: claude завершился с ошибкой (код 1): You've hit your 5-hour limit · resets 5:50pm (UTC)"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864704/",
+    "reason": "модель не прочитала: claude завершился с ошибкой (код 1): You've hit your 5-hour limit · resets 5:50pm (UTC)"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864739/",
+    "reason": "модель не прочитала: claude завершился с ошибкой (код 1): You've hit your 5-hour limit · resets 5:50pm (UTC)"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864748/",
+    "reason": "новая, ещё не прочитана"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11882036/",
+    "reason": "новая, ещё не прочитана"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11882827/",
+    "reason": "новая, ещё не прочитана"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11883028/",
+    "reason": "новая, ещё не прочитана"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884191/",
+    "reason": "новая, ещё не прочитана"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884289/",
+    "reason": "новая, ещё не прочитана"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884303/",
+    "reason": "новая, ещё не прочитана"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884539/",
+    "reason": "новая, ещё не прочитана"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11884540/",
+    "reason": "новая, ещё не прочитана"
+   }
+  ]
+ },
+ {
+  "id": "charter-3713957",
+  "kind": "charter",
+  "title": "Документация FIB",
+  "short": "Документация FIB",
+  "url": "https://forum.majestic-rp.ru/threads/dokumentatsiya-fib.3713957/",
+  "section": "Federal Investigation Bureau",
+  "section_url": "https://forum.majestic-rp.ru/forums/federal-investigation-bureau.1370/",
+  "author": "neogta5rp",
+  "posted": "2026-11-03T02:47:57+0300",
+  "last_edit": "2026-12-06T17:41:25+0300",
+  "status": "active",
+  "text_chars": 124,
+  "articles": 1,
+  "hash": "cecc72dbd0cbd561b75c67bf36dcc96c3cf149ad",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11740881/",
+    "post_id": 11740881,
+    "author": "neogta5rp",
+    "posted": "2026-11-03T02:47:57+0300",
+    "last_edit": null,
+    "images": [
+     "https://lh7-rt.googleusercontent.com/docsz/AD_4nXdAb8EbTwhf8rod-fgeUfaPVvqm2EjQHrichATQVJo0cybEgt9ar_nD2h7sAHqpmPhYIsbX4DTn3SrZkGdYq3BfIVanfN05LDNmUZvm0nya3w1bsAJy89x0jVkPVW7xmWrH_uP_6Q?key=0esLg5OCNWJwpzeRvmOlUQ"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864945/",
+    "post_id": 11864945,
+    "author": "neogta5rp",
+    "posted": "2026-12-06T17:41:25+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/6EpccJG.png",
+     "https://i.imgur.com/WVZe4pW.png"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11864945/",
+    "reason": "новая, ещё не прочитана"
+   }
+  ]
+ },
+ {
+  "id": "charter-3713948",
+  "kind": "charter",
+  "title": "Внутренний Устав FIB",
+  "short": "Внутренний Устав FIB",
+  "url": "https://forum.majestic-rp.ru/threads/vnutrennii-ustav-fib.3713948/",
+  "section": "Federal Investigation Bureau",
+  "section_url": "https://forum.majestic-rp.ru/forums/federal-investigation-bureau.1370/",
+  "author": "neogta5rp",
+  "posted": "2026-11-03T02:38:15+0300",
+  "last_edit": "2026-11-03T02:38:15+0300",
+  "status": "active",
+  "text_chars": 26361,
+  "articles": 105,
+  "hash": "ed55732a4ef87d6afb307414fd2ed5895b2d41ce",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11740846/",
+    "post_id": 11740846,
+    "author": "neogta5rp",
+    "posted": "2026-11-03T02:38:15+0300",
+    "last_edit": null,
+    "images": [
+     "https://lh7-rt.googleusercontent.com/docsz/AD_4nXdAb8EbTwhf8rod-fgeUfaPVvqm2EjQHrichATQVJo0cybEgt9ar_nD2h7sAHqpmPhYIsbX4DTn3SrZkGdYq3BfIVanfN05LDNmUZvm0nya3w1bsAJy89x0jVkPVW7xmWrH_uP_6Q?key=0esLg5OCNWJwpzeRvmOlUQ"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "charter-3746757",
+  "kind": "charter",
+  "title": "SANG | Устав внутренней службы.",
+  "short": "SANG | Устав внутренней службы.",
+  "url": "https://forum.majestic-rp.ru/threads/sang-ustav-vnutrennei-sluzhby.3746757/",
+  "section": "San-Andreas National Guard",
+  "section_url": "https://forum.majestic-rp.ru/forums/san-andreas-national-guard.1371/",
+  "author": "timmoor",
+  "posted": "2026-11-24T03:54:10+0300",
+  "last_edit": "2026-12-12T00:14:13+0300",
+  "status": "active",
+  "text_chars": 17811,
+  "articles": 80,
+  "hash": "e12b81fed43c9fe54be513fb5e2370b9e173b3d8",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "charter-3746756",
+  "kind": "charter",
+  "title": "SANG | Дисциплинарный устав.",
+  "short": "SANG | Дисциплинарный устав.",
+  "url": "https://forum.majestic-rp.ru/threads/sang-distsiplinarnyi-ustav.3746756/",
+  "section": "San-Andreas National Guard",
+  "section_url": "https://forum.majestic-rp.ru/forums/san-andreas-national-guard.1371/",
+  "author": "timmoor",
+  "posted": "2026-11-24T03:53:35+0300",
+  "last_edit": "2026-12-12T00:19:38+0300",
+  "status": "active",
+  "text_chars": 15393,
+  "articles": 71,
+  "hash": "65f028cd9c3d6001de998a3b1ec6faeefa049a22",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "charter-3666213",
+  "kind": "charter",
+  "title": "WN・Правила редактирования объявлений (ПРО) / Правила публикации объявлений (ППО) организации Weazel News",
+  "short": "WN・Правила редактирования объявлений (ПРО) / Правила публикации объявлений (ППО) организации Weazel News",
+  "url": "https://forum.majestic-rp.ru/threads/wn-pravila-redaktirovaniya-ob-yavlenii-pro-pravila-publikatsii-ob-yavlenii-ppo-organizatsii-weazel-news.3666213/",
+  "section": "Weazel News",
+  "section_url": "https://forum.majestic-rp.ru/forums/weazel-news.1366/",
+  "author": "vladislava_vvvv",
+  "posted": "2026-10-06T23:29:50+0300",
+  "last_edit": "2026-10-06T23:29:50+0300",
+  "status": "active",
+  "text_chars": 14406,
+  "articles": 67,
+  "hash": "6d35d8aa310597774b066ad98cd6204fef5a9912",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "charter-3666199",
+  "kind": "charter",
+  "title": "WN・Внутренний устав организации Weazel News",
+  "short": "WN・Внутренний устав организации Weazel News",
+  "url": "https://forum.majestic-rp.ru/threads/wn-vnutrennii-ustav-organizatsii-weazel-news.3666199/",
+  "section": "Weazel News",
+  "section_url": "https://forum.majestic-rp.ru/forums/weazel-news.1366/",
+  "author": "vladislava_vvvv",
+  "posted": "2026-10-06T23:22:35+0300",
+  "last_edit": "2026-10-24T14:43:26+0300",
+  "status": "active",
+  "text_chars": 15806,
+  "articles": 67,
+  "hash": "8ca13efdf6c2edd5b3768ce856cedb73f84b67e5",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "charter-3666232",
+  "kind": "charter",
+  "title": "WN・Регламент проведения предвыборных дебатов",
+  "short": "WN・Регламент проведения предвыборных дебатов",
+  "url": "https://forum.majestic-rp.ru/threads/wn-reglament-provedeniya-predvybornykh-debatov.3666232/",
+  "section": "Weazel News",
+  "section_url": "https://forum.majestic-rp.ru/forums/weazel-news.1366/",
+  "author": "vladislava_vvvv",
+  "posted": "2026-10-06T23:37:21+0300",
+  "last_edit": "2026-10-06T23:37:21+0300",
+  "status": "active",
+  "text_chars": 956,
+  "articles": 1,
+  "hash": "1ef944ba1b0fcdcea31b643b82b8c71617795ae1",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "court_rules-3730593",
+  "kind": "court_rules",
+  "title": "Государственная пошлина",
+  "short": "Государственная пошлина",
+  "url": "https://forum.majestic-rp.ru/threads/gosudarstvennaya-poshlina.3730593/",
+  "section": "Судебная власть",
+  "section_url": "https://forum.majestic-rp.ru/forums/sudebnaya-vlast.1355/",
+  "author": "Archive Justice",
+  "posted": "2026-11-13T19:16:34+0300",
+  "last_edit": "2026-12-08T18:22:23+0300",
+  "status": "active",
+  "text_chars": 1232,
+  "articles": 4,
+  "hash": "9ec0fdcb66f1997474cfcdc74589320e69ea4dce",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11792751/",
+    "post_id": 11792751,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T19:16:14+0300",
+    "last_edit": "2026-11-13T19:21:43+0300",
+    "images": [
+     "https://e.radikal.host/2026/11/13/image6557426e8362fe17.png"
+    ],
+    "document": true,
+    "linked": true
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "court_rules-3729877",
+  "kind": "court_rules",
+  "title": "Регламент по пребыванию на территории зала судебного заседания",
+  "short": "Регламент по пребыванию на территории зала судебного заседания",
+  "url": "https://forum.majestic-rp.ru/threads/reglament-po-prebyvaniyu-na-territorii-zala-sudebnogo-zasedaniya.3729877/",
+  "section": "Судебная власть",
+  "section_url": "https://forum.majestic-rp.ru/forums/sudebnaya-vlast.1355/",
+  "author": "Archive Justice",
+  "posted": "2026-11-13T03:08:43+0300",
+  "last_edit": "2026-11-13T03:08:43+0300",
+  "status": "active",
+  "text_chars": 0,
+  "articles": 2,
+  "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11790330/",
+    "post_id": 11790330,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T03:08:43+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/13/imagec5e215d9dedadd1f.png",
+     "https://e.radikal.host/2026/11/13/image159224539282294c.png"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "court_rules-3729764",
+  "kind": "court_rules",
+  "title": "Документация Верховного суда",
+  "short": "Документация Верховного суда",
+  "url": "https://forum.majestic-rp.ru/threads/dokumentatsiya-verkhovnogo-suda.3729764/",
+  "section": "Верховный суд",
+  "section_url": "https://forum.majestic-rp.ru/forums/verkhovnyi-sud.1356/",
+  "author": "Archive Justice",
+  "posted": "2026-11-13T00:51:02+0300",
+  "last_edit": "2026-12-23T19:07:11+0300",
+  "status": "active",
+  "text_chars": 72267,
+  "articles": 396,
+  "hash": "9781ac6af378836712e4f87876bfac9de04f7a8f",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11790071/",
+    "post_id": 11790071,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T01:01:07+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/13/SC-ADM-001.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11790080/",
+    "post_id": 11790080,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T01:06:21+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/13/imagef5ab5e42ba9008ec.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11790103/",
+    "post_id": 11790103,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T01:12:36+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/13/imagec722480c589ae77e.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11790127/",
+    "post_id": 11790127,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T01:20:08+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/13/image93871b9ef6238b0c.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11790313/",
+    "post_id": 11790313,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T02:58:15+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/13/imageb692aa0eb02d7cf9.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11790329/",
+    "post_id": 11790329,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T03:08:02+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/13/imagec5e215d9dedadd1f.png",
+     "https://e.radikal.host/2026/11/13/image159224539282294c.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11792751/",
+    "post_id": 11792751,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T19:16:14+0300",
+    "last_edit": "2026-11-13T19:21:43+0300",
+    "images": [
+     "https://e.radikal.host/2026/11/13/image6557426e8362fe17.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11793086/",
+    "post_id": 11793086,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T20:15:43+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/13/imagecf719ef28d4e63b8.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11793445/",
+    "post_id": 11793445,
+    "author": "Archive Justice",
+    "posted": "2026-11-13T21:19:46+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/13/imaged1bd534b07d89a1d.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11793606/",
+    "post_id": 11793606,
+    "author": "Arkasha Justice",
+    "posted": "2026-11-13T21:47:21+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eY6Yw.png",
+     "https://i.yapx.ru/eY6ZB.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11793678/",
+    "post_id": 11793678,
+    "author": "Arkasha Justice",
+    "posted": "2026-11-13T22:01:26+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.yapx.ru/eY6vi.png",
+     "https://i.yapx.ru/eY6r0.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11794358/",
+    "post_id": 11794358,
+    "author": "jinatsu paris",
+    "posted": "2026-11-14T00:20:52+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/SuVm8OO77HVikGAwWaW6Ky1fOwHGpluB.jpeg",
+     "https://cdn.docossum.com/documents/SsuQitpmpZ6ThVtsCB4Ruyaon6qkDa9a.jpeg",
+     "https://cdn.docossum.com/documents/1bqATgK7zkSGE2tWj7hGFa8qvPyLpcBX.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11794387/",
+    "post_id": 11794387,
+    "author": "jinatsu paris",
+    "posted": "2026-11-14T00:30:10+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/l6LPgnlHf5Soofhec8bnbm7pkp25C49V.jpeg",
+     "https://cdn.docossum.com/documents/iVcoVeOKSftM6V2kSdxt7F2P2nD1fmoy.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11794409/",
+    "post_id": 11794409,
+    "author": "jinatsu paris",
+    "posted": "2026-11-14T00:34:30+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/templates-assets/nWzLy8bMSppzZLcYAdVNm4I8tO7k5DCD.png",
+     "https://i.ibb.co/nNHTVqcN/inoy-org-podpis-1.png",
+     "https://cdn.docossum.com/templates-assets/uJdCxT0I9vTqh1ew31J3SgPC6NOlXZVA.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11797697/",
+    "post_id": 11797697,
+    "author": "Archive Justice",
+    "posted": "2026-11-14T19:20:51+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/14/image48b9d0793568a337.png",
+     "https://e.radikal.host/2026/11/14/IZOBRAZENIE_2026-11-14_191958284.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11799751/",
+    "post_id": 11799751,
+    "author": "jinatsu paris",
+    "posted": "2026-11-15T01:05:22+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/LeoeFFFWVQLcLMZqbmSkKw91Nz3D1bo2.jpeg",
+     "https://cdn.docossum.com/documents/JLsCH6fuzHJgJxUUnRMI7jRW6vwFSq7X.jpeg",
+     "https://cdn.docossum.com/documents/paQlsuAul3c0DZx6ifINLliE1uBEakOa.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11800049/",
+    "post_id": 11800049,
+    "author": "Archive Justice",
+    "posted": "2026-11-15T03:03:13+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/15/imaged8496d4e488b9810.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11800082/",
+    "post_id": 11800082,
+    "author": "Archive Justice",
+    "posted": "2026-11-15T03:25:55+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/15/image8636f59c56516ecd.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11801350/",
+    "post_id": 11801350,
+    "author": "jinatsu paris",
+    "posted": "2026-11-15T13:12:18+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/QUKUTKyxBdAmSYQ2TMD2HMdaPflSb6Ih.jpeg",
+     "https://cdn.docossum.com/documents/Vfp7E117KzwhPwZ8UXOHJmXd9qPOgymD.jpeg",
+     "https://cdn.docossum.com/documents/H1rXwckfb8wagmuh8K47BKwm4D597D2V.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11805891/",
+    "post_id": 11805891,
+    "author": "Archive Justice",
+    "posted": "2026-11-16T04:14:20+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/16/imagee2688113def453e7.png",
+     "https://e.radikal.host/2026/11/16/IZOBRAZENIE_2026-11-16_040752058.png",
+     "https://e.radikal.host/2026/11/16/IZOBRAZENIE_2026-11-16_040801478.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11806048/",
+    "post_id": 11806048,
+    "author": "Archive Justice",
+    "posted": "2026-11-16T06:33:23+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/16/image6923400a7978e688.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11809037/",
+    "post_id": 11809037,
+    "author": "jinatsu paris",
+    "posted": "2026-11-16T21:25:41+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/templates-assets/nWzLy8bMSppzZLcYAdVNm4I8tO7k5DCD.png",
+     "https://i.ibb.co/nNHTVqcN/inoy-org-podpis-1.png",
+     "https://cdn.docossum.com/templates-assets/uJdCxT0I9vTqh1ew31J3SgPC6NOlXZVA.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11809467/",
+    "post_id": 11809467,
+    "author": "Archive Justice",
+    "posted": "2026-11-16T22:48:25+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/16/imagee1f841baf481fd53.png",
+     "https://e.radikal.host/2026/11/16/IZOBRAZENIE_2026-11-16_224704857.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11814869/",
+    "post_id": 11814869,
+    "author": "Archive Justice",
+    "posted": "2026-11-18T03:26:25+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/18/imagebc4e29774104634e.png",
+     "https://e.radikal.host/2026/11/18/IZOBRAZENIE_2026-11-18_032533267.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11814878/",
+    "post_id": 11814878,
+    "author": "Archive Justice",
+    "posted": "2026-11-18T03:28:49+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/18/image6bc791c6db30b1fb.png",
+     "https://e.radikal.host/2026/11/18/IZOBRAZENIE_2026-11-18_032812030.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11814884/",
+    "post_id": 11814884,
+    "author": "Archive Justice",
+    "posted": "2026-11-18T03:32:51+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/18/imagef08b23b7c2a426d6.png",
+     "https://e.radikal.host/2026/11/18/IZOBRAZENIE_2026-11-18_033217759.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11814905/",
+    "post_id": 11814905,
+    "author": "Archive Justice",
+    "posted": "2026-11-18T03:52:29+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/18/imagef1b4abd9069dcdd3.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11814909/",
+    "post_id": 11814909,
+    "author": "Archive Justice",
+    "posted": "2026-11-18T04:00:48+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/18/imagef6d5a3e88fc6ed98.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11817653/",
+    "post_id": 11817653,
+    "author": "jinatsu paris",
+    "posted": "2026-11-18T20:16:33+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/templates-assets/nWzLy8bMSppzZLcYAdVNm4I8tO7k5DCD.png",
+     "https://i.ibb.co/nNHTVqcN/inoy-org-podpis-1.png",
+     "https://cdn.docossum.com/templates-assets/uJdCxT0I9vTqh1ew31J3SgPC6NOlXZVA.png",
+     "https://cdn.docossum.com/templates-assets/nWzLy8bMSppzZLcYAdVNm4I8tO7k5DCD.png",
+     "https://i.ibb.co/nNHTVqcN/inoy-org-podpis-1.png",
+     "https://cdn.docossum.com/templates-assets/uJdCxT0I9vTqh1ew31J3SgPC6NOlXZVA.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11818550/",
+    "post_id": 11818550,
+    "author": "Archive Justice",
+    "posted": "2026-11-18T22:59:33+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/18/image73315b6d6f2b35ad.png",
+     "https://e.radikal.host/2026/11/18/IZOBRAZENIE_2026-11-18_225908406.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11818677/",
+    "post_id": 11818677,
+    "author": "Archive Justice",
+    "posted": "2026-11-18T23:26:32+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/18/image167005ceab623562.png",
+     "https://e.radikal.host/2026/11/18/IZOBRAZENIE_2026-11-18_232505114.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11821923/",
+    "post_id": 11821923,
+    "author": "jinatsu paris",
+    "posted": "2026-11-19T20:10:00+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/tnlaU3CYexKgKxI4Ld20qQG7Fdd7IhZX.jpeg",
+     "https://cdn.docossum.com/documents/UIVoVelzsQe5iMqtgxcYe8T4iHYW9fiM.jpeg",
+     "https://cdn.docossum.com/documents/G8fqcqfgnvtQP6tYlYqB0jzP5haG4o54.jpeg",
+     "https://cdn.docossum.com/documents/PlapCh9GXqH5x9C0wbAaoVyol3s3Ok0j.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11824644/",
+    "post_id": 11824644,
+    "author": "Archive Justice",
+    "posted": "2026-11-20T12:24:45+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/20/imagede81b67daa74437d.png",
+     "https://e.radikal.host/2026/11/20/IZOBRAZENIE_2026-11-20_122340536.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11824650/",
+    "post_id": 11824650,
+    "author": "Archive Justice",
+    "posted": "2026-11-20T12:27:44+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/20/image702576d9302dee6f.png",
+     "https://e.radikal.host/2026/11/20/IZOBRAZENIE_2026-11-20_122719097.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11824667/",
+    "post_id": 11824667,
+    "author": "Archive Justice",
+    "posted": "2026-11-20T12:33:07+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/20/image3d644a9773efe36b.png",
+     "https://e.radikal.host/2026/11/20/IZOBRAZENIE_2026-11-20_123234830.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11824678/",
+    "post_id": 11824678,
+    "author": "Archive Justice",
+    "posted": "2026-11-20T12:36:42+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/20/imagec286f6d7cd81f596.png",
+     "https://e.radikal.host/2026/11/20/IZOBRAZENIE_2026-11-20_123555093.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11824701/",
+    "post_id": 11824701,
+    "author": "Archive Justice",
+    "posted": "2026-11-20T12:44:52+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/20/imagee0e121dd46fea24a.png",
+     "https://e.radikal.host/2026/11/20/IZOBRAZENIE_2026-11-20_124425253.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11824736/",
+    "post_id": 11824736,
+    "author": "Archive Justice",
+    "posted": "2026-11-20T13:00:51+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/20/image062b358c80610f6f.png",
+     "https://e.radikal.host/2026/11/20/IZOBRAZENIE_2026-11-20_125029144.png",
+     "https://e.radikal.host/2026/11/20/IZOBRAZENIE_2026-11-20_125036284.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11828880/",
+    "post_id": 11828880,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T06:39:59+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/image58213042995bfb95.png",
+     "https://e.radikal.host/2026/11/21/IZOBRAZENIE_2026-11-21_063852386.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11828882/",
+    "post_id": 11828882,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T06:40:35+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/image98559d26d7cf5ddb.png",
+     "https://e.radikal.host/2026/11/21/IZOBRAZENIE_2026-11-21_064016236.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11828894/",
+    "post_id": 11828894,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T06:48:59+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/image1669e3b198eefdbe.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11828899/",
+    "post_id": 11828899,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T06:53:33+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/imageee1860eb08516111.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11828999/",
+    "post_id": 11828999,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T07:51:53+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/image6a2c07c3b3361292.png",
+     "https://e.radikal.host/2026/11/21/IZOBRAZENIE_2026-11-21_075022045.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11829289/",
+    "post_id": 11829289,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T09:58:32+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/image35cda694db81db6e.png",
+     "https://e.radikal.host/2026/11/21/IZOBRAZENIE_2026-11-21_095656832.png",
+     "https://e.radikal.host/2026/11/21/IZOBRAZENIE_2026-11-21_095704111.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11829339/",
+    "post_id": 11829339,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T10:22:17+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/image26b404fc337c5012.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11831277/",
+    "post_id": 11831277,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T18:03:58+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/image391625ba9439f3de.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11831280/",
+    "post_id": 11831280,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T18:04:11+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/image2812a357f0133b66.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11831289/",
+    "post_id": 11831289,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T18:05:53+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/imagebbd4d1b2f65e365e.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11831741/",
+    "post_id": 11831741,
+    "author": "Archive Justice",
+    "posted": "2026-11-21T19:42:52+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/21/image0a13fefec02a5d14.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11836979/",
+    "post_id": 11836979,
+    "author": "Archive Justice",
+    "posted": "2026-11-22T17:41:05+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/22/image028725bead56f381.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11840497/",
+    "post_id": 11840497,
+    "author": "Archive Justice",
+    "posted": "2026-11-23T11:31:36+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/23/image61ed78e7dcf2d396.png",
+     "https://e.radikal.host/2026/11/23/IZOBRAZENIE_2026-11-23_113100865.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11840556/",
+    "post_id": 11840556,
+    "author": "Archive Justice",
+    "posted": "2026-11-23T11:46:40+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/23/imageefdb39673d92e410.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11840586/",
+    "post_id": 11840586,
+    "author": "Archive Justice",
+    "posted": "2026-11-23T11:56:54+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/23/imagecf337125b1970dc9.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11846094/",
+    "post_id": 11846094,
+    "author": "Archive Justice",
+    "posted": "2026-11-24T18:06:57+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/24/image8937430ca0742c2b.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11849049/",
+    "post_id": 11849049,
+    "author": "Archive Justice",
+    "posted": "2026-11-25T09:38:57+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/25/image8f043a4ff16c24f9.png",
+     "https://e.radikal.host/2026/11/25/IZOBRAZENIE_2026-11-25_093543137.png",
+     "https://e.radikal.host/2026/11/25/IZOBRAZENIE_2026-11-25_093550579.png",
+     "https://e.radikal.host/2026/11/25/IZOBRAZENIE_2026-11-25_093557716.png",
+     "https://e.radikal.host/2026/11/25/IZOBRAZENIE_2026-11-25_093603298.png",
+     "https://e.radikal.host/2026/11/25/IZOBRAZENIE_2026-11-25_093608940.png",
+     "https://e.radikal.host/2026/11/25/IZOBRAZENIE_2026-11-25_093614441.png",
+     "https://e.radikal.host/2026/11/25/IZOBRAZENIE_2026-11-25_093620176.png",
+     "https://e.radikal.host/2026/11/25/IZOBRAZENIE_2026-11-25_093626083.png",
+     "https://e.radikal.host/2026/11/25/IZOBRAZENIE_2026-11-25_093632659.png",
+     "https://e.radikal.host/2026/11/25/IZOBRAZENIE_2026-11-25_093638982.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11853588/",
+    "post_id": 11853588,
+    "author": "Archive Justice",
+    "posted": "2026-11-26T12:04:25+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/26/imageb23fea79ab49bbe9.png",
+     "https://e.radikal.host/2026/11/26/IZOBRAZENIE_2026-11-26_120240083.png",
+     "https://e.radikal.host/2026/11/26/IZOBRAZENIE_2026-11-26_120245937.png",
+     "https://e.radikal.host/2026/11/26/IZOBRAZENIE_2026-11-26_120252032.png",
+     "https://e.radikal.host/2026/11/26/IZOBRAZENIE_2026-11-26_120258156.png",
+     "https://e.radikal.host/2026/11/26/IZOBRAZENIE_2026-11-26_120303973.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11854448/",
+    "post_id": 11854448,
+    "author": "Ferny Deposhvili",
+    "posted": "2026-11-26T16:50:54+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1569757442890403931/1575508226043150377/image.png?ex=6b0989e0&is=6b083860&hm=c75a6a171371cf0006332c4cc3935ac4a87c9291d60c2c772191dd7eb5170833&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11856367/",
+    "post_id": 11856367,
+    "author": "Archive Justice",
+    "posted": "2026-11-27T12:14:15+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/27/image03f21e0e64b41f72.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121010340.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121016218.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121022542.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121027932.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121033212.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121039401.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121044569.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121049947.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121055238.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121101422.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121107236.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121112165.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121117634.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121123179.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121127824.png",
+     "https://e.radikal.host/2026/11/27/IZOBRAZENIE_2026-11-27_121133001.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11857233/",
+    "post_id": 11857233,
+    "author": "Archive Justice",
+    "posted": "2026-11-28T00:29:41+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/28/image1c84a4c72892d6fa.png",
+     "https://e.radikal.host/2026/11/28/IZOBRAZENIE_2026-11-28_002826905.png",
+     "https://e.radikal.host/2026/11/28/IZOBRAZENIE_2026-11-28_002831281.png",
+     "https://e.radikal.host/2026/11/28/IZOBRAZENIE_2026-11-28_002835845.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11858256/",
+    "post_id": 11858256,
+    "author": "Yaranchik",
+    "posted": "2026-11-28T23:01:58+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/oySobrpkmvrOOgEI2Dk0HjAxDCAYf2k5.jpeg",
+     "https://cdn.docossum.com/documents/3nRbxRdTHTtR1O1RinYxcN40mkodlnjA.jpeg",
+     "https://cdn.docossum.com/documents/vrG0td4bF2nxCbPcNIzG0URbdSHKNevl.jpeg",
+     "https://cdn.docossum.com/documents/g2T2tnkGuqziz5wV5q1ajUrjcLY2EnWP.jpeg",
+     "https://cdn.docossum.com/documents/NkS3iXvcweXr4k1h4K03X7BIxkIAnEGs.jpeg",
+     "https://cdn.docossum.com/documents/3hHJrV0gFlQ0SioSRTHhvmbBZIF4kfaz.jpeg",
+     "https://cdn.docossum.com/documents/KxB2xzbBNTK4cEPW3jB1FPGksnUTPlAL.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11858714/",
+    "post_id": 11858714,
+    "author": "Archive Justice",
+    "posted": "2026-11-29T13:38:20+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/29/image5be75d66beea2ad7.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_133426832.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_133431407.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_133437056.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_133442033.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_133448137.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_133452810.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_133457456.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_133502721.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_133508068.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_133512866.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11858885/",
+    "post_id": 11858885,
+    "author": "Archive Justice",
+    "posted": "2026-11-29T15:52:23+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/29/image73ba1a038d68cd6e.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_154823483.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_154828574.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_154834315.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_154839299.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_154845094.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_154851186.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_154903176.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_154908404.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11858893/",
+    "post_id": 11858893,
+    "author": "Archive Justice",
+    "posted": "2026-11-29T16:01:47+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/29/imageb528ec0eb4e55a22.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_155957095.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_160002293.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_160007698.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_160013443.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_160017859.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_160023043.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11859271/",
+    "post_id": 11859271,
+    "author": "Ferny Deposhvili",
+    "posted": "2026-11-29T21:42:29+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1452695378905534514/1576587320583393371/image.png?ex=6b0d76dc&is=6b0c255c&hm=c9b0c3d60fc9ac7d4b3ac14b7f6dc533ffc41fef112f8d2573e39b27cc149438&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11859273/",
+    "post_id": 11859273,
+    "author": "Ferny Deposhvili",
+    "posted": "2026-11-29T21:43:30+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.discordapp.com/attachments/1452695378905534514/1576587335532019772/image.png?ex=6b0d76e0&is=6b0c2560&hm=7dcc4447b73301bdf635d682b7d9c26b230b8bd2249c06a19be2ef3e6d315c14&"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11859311/",
+    "post_id": 11859311,
+    "author": "Ferny Deposhvili",
+    "posted": "2026-11-29T22:27:12+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/8OsO442.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11859553/",
+    "post_id": 11859553,
+    "author": "Archive Justice",
+    "posted": "2026-11-30T08:25:36+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/30/imaged0f2f3cc86cdfc45.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_082345781.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_082350852.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_082356726.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_082402716.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_082415386.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11859556/",
+    "post_id": 11859556,
+    "author": "Archive Justice",
+    "posted": "2026-11-30T08:41:38+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/30/image1f58057336f3225f.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_083418811.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_083424832.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_083430357.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_083435790.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_083710051.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_083716036.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11859557/",
+    "post_id": 11859557,
+    "author": "Archive Justice",
+    "posted": "2026-11-30T08:41:56+0300",
+    "last_edit": "2026-11-30T08:51:48+0300",
+    "images": [
+     "https://e.radikal.host/2026/11/30/imageee655cf634b2eb13.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_085004109.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_085008648.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_085025708.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_085029989.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_085035538.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_085040864.png",
+     "https://e.radikal.host/2026/11/30/IZOBRAZENIE_2026-11-30_085046646.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11860859/",
+    "post_id": 11860859,
+    "author": "Archive Justice",
+    "posted": "2026-12-01T21:34:19+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/01/image8efe1c8c014489ba.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11860867/",
+    "post_id": 11860867,
+    "author": "Archive Justice",
+    "posted": "2026-12-01T21:43:11+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/01/image71cbed536f086c1b.png",
+     "https://e.radikal.host/2026/12/01/IZOBRAZENIE_2026-12-01_214247779.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11860881/",
+    "post_id": 11860881,
+    "author": "Archive Justice",
+    "posted": "2026-12-01T21:56:44+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/01/image1beb5f272cc8c07f.png",
+     "https://e.radikal.host/2026/12/01/IZOBRAZENIE_2026-12-01_215554039.png",
+     "https://e.radikal.host/2026/12/01/IZOBRAZENIE_2026-12-01_215559210.png",
+     "https://e.radikal.host/2026/12/01/IZOBRAZENIE_2026-12-01_215604274.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11861342/",
+    "post_id": 11861342,
+    "author": "Archive Justice",
+    "posted": "2026-12-02T15:41:23+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/02/image56cfc6944a05731c.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_153935218.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_153940401.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_153945533.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_153950798.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_153956083.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_154001487.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_154007660.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11861357/",
+    "post_id": 11861357,
+    "author": "Archive Justice",
+    "posted": "2026-12-02T16:15:00+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/02/imagedbde0d3e806de078.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_161323859.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_161328559.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_161333266.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_161338070.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_161342664.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_161347096.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_161351325.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11861404/",
+    "post_id": 11861404,
+    "author": "Archive Justice",
+    "posted": "2026-12-02T17:13:09+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/02/image2b19e868d584b3da.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_171132170.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_171137573.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_171142417.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_171147450.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_171152419.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11861417/",
+    "post_id": 11861417,
+    "author": "Archive Justice",
+    "posted": "2026-12-02T17:37:34+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/02/imagea26dc82c25f00683.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_173601535.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_173606463.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_173611646.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_173616366.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_173621652.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_173626231.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11861444/",
+    "post_id": 11861444,
+    "author": "Archive Justice",
+    "posted": "2026-12-02T18:13:47+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/02/imagea0c88d0c8e92ed79.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_181030606.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_181036386.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_181042190.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_181047820.png",
+     "https://e.radikal.host/2026/12/02/IZOBRAZENIE_2026-12-02_181241908.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11862370/",
+    "post_id": 11862370,
+    "author": "Archive Justice",
+    "posted": "2026-12-03T17:55:55+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/03/imageae94df84a7c67111.png",
+     "https://e.radikal.host/2026/12/03/IZOBRAZENIE_2026-12-03_175408787.png",
+     "https://e.radikal.host/2026/12/03/IZOBRAZENIE_2026-12-03_175413439.png",
+     "https://e.radikal.host/2026/12/03/IZOBRAZENIE_2026-12-03_175418560.png",
+     "https://e.radikal.host/2026/12/03/IZOBRAZENIE_2026-12-03_175423477.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11862375/",
+    "post_id": 11862375,
+    "author": "Archive Justice",
+    "posted": "2026-12-03T18:04:27+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/03/image5c47476f56ab786f.png",
+     "https://e.radikal.host/2026/12/03/IZOBRAZENIE_2026-12-03_180320975.png",
+     "https://e.radikal.host/2026/12/03/IZOBRAZENIE_2026-12-03_180325637.png",
+     "https://e.radikal.host/2026/12/03/IZOBRAZENIE_2026-12-03_180330488.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11863654/",
+    "post_id": 11863654,
+    "author": "Archive Justice",
+    "posted": "2026-12-05T02:09:11+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/05/imageaaffcb1b6e23bb4b.png",
+     "https://e.radikal.host/2026/12/05/IZOBRAZENIE_2026-12-05_020652258.png",
+     "https://e.radikal.host/2026/12/05/IZOBRAZENIE_2026-12-05_020657651.png",
+     "https://e.radikal.host/2026/12/05/IZOBRAZENIE_2026-12-05_020703120.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11863664/",
+    "post_id": 11863664,
+    "author": "Archive Justice",
+    "posted": "2026-12-05T02:15:27+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/05/image04392c377072b835.png",
+     "https://e.radikal.host/2026/12/05/IZOBRAZENIE_2026-12-05_021454943.png",
+     "https://e.radikal.host/2026/12/05/IZOBRAZENIE_2026-12-05_021500670.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11863879/",
+    "post_id": 11863879,
+    "author": "Archive Justice",
+    "posted": "2026-12-05T13:54:41+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/05/image8f368981feed8753.png",
+     "https://e.radikal.host/2026/12/05/IZOBRAZENIE_2026-12-05_135328446.png",
+     "https://e.radikal.host/2026/12/05/IZOBRAZENIE_2026-12-05_135336124.png",
+     "https://e.radikal.host/2026/12/05/IZOBRAZENIE_2026-12-05_135341227.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11865753/",
+    "post_id": 11865753,
+    "author": "Archive Justice",
+    "posted": "2026-12-07T16:24:22+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/07/image668d991eb7e4ef9a.png",
+     "https://e.radikal.host/2026/12/07/IZOBRAZENIE_2026-12-07_162232677.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11866197/",
+    "post_id": 11866197,
+    "author": "Archive Justice",
+    "posted": "2026-12-08T00:39:03+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/08/imagee234d381eae48266.png",
+     "https://e.radikal.host/2026/12/08/IZOBRAZENIE_2026-12-08_004233518.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11866615/",
+    "post_id": 11866615,
+    "author": "Archive Justice",
+    "posted": "2026-12-08T18:21:53+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/08/image96d17183c3ffa14b.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11872110/",
+    "post_id": 11872110,
+    "author": "Archive Justice",
+    "posted": "2026-12-14T05:59:25+0300",
+    "last_edit": "2026-12-14T17:36:14+0300",
+    "images": [
+     "https://e.radikal.host/2026/12/13/imaged9e181334f0f0c2f.md.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11874533/",
+    "post_id": 11874533,
+    "author": "Archive Justice",
+    "posted": "2026-12-16T18:50:54+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/13/imaged9e181334f0f0c2f.md.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11874542/",
+    "post_id": 11874542,
+    "author": "Archive Justice",
+    "posted": "2026-12-16T19:01:10+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/12/13/imaged9e181334f0f0c2f.md.png"
+    ],
+    "document": false,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11881004/",
+    "post_id": 11881004,
+    "author": "Ferny Deposhvili",
+    "posted": "2026-12-23T16:25:18+0300",
+    "last_edit": null,
+    "images": [
+     "https://i.imgur.com/aMqjCwF.jpeg",
+     "https://i.imgur.com/86zQpv1.jpeg",
+     "https://i.imgur.com/SGIZClt.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11793606/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11793678/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11854448/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11859271/",
+    "reason": "удалена с хостинга"
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11859273/",
+    "reason": "удалена с хостинга"
+   }
+  ]
+ },
+ {
+  "id": "court_practice-3750515",
+  "kind": "court_practice",
+  "title": "Толкования Верховного суда штата Сан-Андреас",
+  "short": "Толкования Верховного суда штата Сан-Андреас",
+  "url": "https://forum.majestic-rp.ru/threads/tolkovaniya-verkhovnogo-suda-shtata-san-andreas.3750515/",
+  "section": "Верховный суд",
+  "section_url": "https://forum.majestic-rp.ru/forums/verkhovnyi-sud.1356/",
+  "author": "Archive Justice",
+  "posted": "2026-11-29T17:19:43+0300",
+  "last_edit": "2026-12-09T17:37:39+0300",
+  "status": "active",
+  "text_chars": 10,
+  "articles": 27,
+  "hash": "3b3704fa2b497a2e993cae1b41455ad273eeadc6",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11858994/",
+    "post_id": 11858994,
+    "author": "Yaranchik",
+    "posted": "2026-11-29T17:22:09+0300",
+    "last_edit": null,
+    "images": [
+     "https://media.discordapp.net/attachments/1562148918970683403/1576323255248101396/document-C07ECD.jpeg?ex=6b0c80ee&is=6b0b2f6e&hm=8eb68a6dedff6cf0d65bd1713e1f20ab78b20b57d25ef77d0e62642fa1a22bdf&format=webp&width=748&height=1024",
+     "https://media.discordapp.net/attachments/1562148918970683403/1576323253968834690/document-7E8264.jpeg?ex=6b0c80ee&is=6b0b2f6e&hm=4538cd2fd82d283d2d52b9b56b0dacc278bf039873ec6e1503857c4ff4289999&format=webp&width=748&height=1024",
+     "https://media.discordapp.net/attachments/1562148918970683403/1576323255545888798/document-D88C39.jpeg?ex=6b0c80ee&is=6b0b2f6e&hm=718cce853b9b78d627674f5c4922dd20afe1f189974e58af15049a0eef989e62&format=webp&width=748&height=1024",
+     "https://media.discordapp.net/attachments/1562148918970683403/1576323254954762240/document-AB09BE.jpeg?ex=6b0c80ee&is=6b0b2f6e&hm=3cac702eb2c99a3b6d80c4b62b97ba1a8b995551af790fbc8d44e53e1debede8&format=webp&width=748&height=1024",
+     "https://media.discordapp.net/attachments/1562148918970683403/1576323254589726800/document-33F87B.jpeg?ex=6b0c80ee&is=6b0b2f6e&hm=c65da9b89f9ae302a0450e2b82bfe912bc63817999d7ecf21b9d1666b27d4f36&format=webp&width=748&height=1024",
+     "https://media.discordapp.net/attachments/1562148918970683403/1576323254275281059/document-9E1AF0.jpeg?ex=6b0c80ee&is=6b0b2f6e&hm=db9b695fb6556d48976031d3a8b3b47b809590390ca3edc992d55c944260d8a0&format=webp&width=748&height=1024",
+     "https://media.discordapp.net/attachments/1562148918970683403/1576323255860600953/document-F5E3F8.jpeg?ex=6b0c80ee&is=6b0b2f6e&hm=3f848cb783afbf2a151867feac0276bc8ee05e7d2cc6186efa7c42e58944b213&format=webp&width=748&height=1024"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11858999/",
+    "post_id": 11858999,
+    "author": "Archive Justice",
+    "posted": "2026-11-29T17:26:15+0300",
+    "last_edit": null,
+    "images": [
+     "https://e.radikal.host/2026/11/29/imageed7e94e82144e72e.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_172323971.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_172330594.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_172337847.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_172345913.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_172353569.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_172359253.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_172406789.png",
+     "https://e.radikal.host/2026/11/29/IZOBRAZENIE_2026-11-29_172450080.png"
+    ],
+    "document": true,
+    "linked": false
+   },
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11867374/",
+    "post_id": 11867374,
+    "author": "Yaranchik",
+    "posted": "2026-12-09T17:37:39+0300",
+    "last_edit": null,
+    "images": [
+     "https://cdn.docossum.com/documents/NArGsIW4gNRieJWuVNXa6xpgrQZiuUwl.jpeg",
+     "https://cdn.docossum.com/documents/K0FAt6Xbmj8CQh8R7eYf6OnuhPa7HKiJ.jpeg",
+     "https://cdn.docossum.com/documents/VevnZFGjxmXsaoPX5604ocG8dNQUJXyU.jpeg",
+     "https://cdn.docossum.com/documents/lAlgDaL56CTb5y1cpL33T13TpnJ7Yopu.jpeg",
+     "https://cdn.docossum.com/documents/3kVpkESe35GBFFuOqHnXlsdi0a9lktHM.jpeg",
+     "https://cdn.docossum.com/documents/54EkmNEbjDIuIdz2simRrCnImItJ8oWP.jpeg",
+     "https://cdn.docossum.com/documents/Vw3ZrHez4GWTG1lOJBv6GsQAJ04fA72F.jpeg",
+     "https://cdn.docossum.com/documents/FE0SagP5lVGcL3ORDmzaRR9N6Mdnw7sn.jpeg",
+     "https://cdn.docossum.com/documents/eyDI9tyUSTunBR802j05wJF79Tafzagy.jpeg",
+     "https://cdn.docossum.com/documents/g5nfeQBSUSuR0sYhtFhf4LmGDmxVIDcF.jpeg"
+    ],
+    "document": true,
+    "linked": false
+   }
+  ],
+  "unread_images": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/11858994/",
+    "reason": "удалена с хостинга"
+   }
+  ]
+ },
+ {
+  "id": "server_rules-2736440",
+  "kind": "server_rules",
+  "title": "Правила предвыборной гонки",
+  "short": "Правила предвыборной гонки",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-predvybornoi-gonki.2736440/",
+  "section": "Portland",
+  "section_url": "https://forum.majestic-rp.ru/forums/portland.1390/",
+  "author": "rich",
+  "posted": "2025-12-18T19:30:22+0300",
+  "last_edit": "2025-12-18T19:30:22+0300",
+  "status": "active",
+  "text_chars": 2487,
+  "articles": 16,
+  "hash": "17faf813934192268f99dff7ab29f1dbddfe9c65",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "server_rules-2736442",
+  "kind": "server_rules",
+  "title": "Правила нападения / обороны Форта-Занкудо, Острова Кайо-Перико, поставок, AirDrop",
+  "short": "Правила нападения / обороны Форта-Занкудо, Острова Кайо-Перико, поставок, AirDrop",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-napadeniya-oborony-forta-zankudo-ostrova-kaio-periko-postavok-airdrop.2736442/",
+  "section": "Portland",
+  "section_url": "https://forum.majestic-rp.ru/forums/portland.1390/",
+  "author": "rich",
+  "posted": "2025-12-18T19:31:01+0300",
+  "last_edit": "2025-12-18T19:31:01+0300",
+  "status": "active",
+  "text_chars": 870,
+  "articles": 3,
+  "hash": "e5585b61c7cfe5d879a07b2dcf1c94b7bd07adc1",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/8577951/",
+    "post_id": 8577951,
+    "author": "rich",
+    "posted": "2025-12-18T19:31:01+0300",
+    "last_edit": null,
+    "images": [
+     "https://forum.majestic-rp.ru/attachments/1687204622619-png.20284/",
+     "https://forum.majestic-rp.ru/attachments/1687204586344-png.20281/",
+     "https://forum.majestic-rp.ru/attachments/1687204613105-png.20283/",
+     "https://forum.majestic-rp.ru/attachments/1687204591463-png.20282/",
+     "https://forum.majestic-rp.ru/attachments/1687204591463-png.20282/"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-8036",
+  "kind": "project_rules",
+  "title": "Основные правила проекта",
+  "short": "Основные правила проекта",
+  "url": "https://forum.majestic-rp.ru/threads/osnovnyye-pravila-proyekta.8036/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2020-04-07T17:59:29+0300",
+  "last_edit": "2026-12-22T14:54:24+0300",
+  "status": "active",
+  "text_chars": 32589,
+  "articles": 107,
+  "hash": "f9c2c53d2645ef6e3ff1791f7e8834db089bb0d2",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-1823529",
+  "kind": "project_rules",
+  "title": "Правила захвата цехов / дилеров",
+  "short": "Правила захвата цехов / дилеров",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-zakhvata-tsekhov-dilerov.1823529/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2024-11-20T06:59:48+0300",
+  "last_edit": "2026-12-21T19:27:36+0300",
+  "status": "active",
+  "text_chars": 2951,
+  "articles": 16,
+  "hash": "42ad1966800489463925d0052d1208035c84e294",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-8254",
+  "kind": "project_rules",
+  "title": "Правила ограблений и похищений",
+  "short": "Правила ограблений и похищений",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-ograblenii-i-pokhishchenii.8254/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2020-04-09T18:21:30+0300",
+  "last_edit": "2026-12-21T19:26:30+0300",
+  "status": "active",
+  "text_chars": 13277,
+  "articles": 51,
+  "hash": "dbbd398a0a76bed258d081132b12282c747b3455",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-299735",
+  "kind": "project_rules",
+  "title": "Правила ограбления банков",
+  "short": "Правила ограбления банков",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-ogrableniya-bankov.299735/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2021-04-13T00:24:49+0300",
+  "last_edit": "2026-12-21T19:25:09+0300",
+  "status": "active",
+  "text_chars": 3394,
+  "articles": 21,
+  "hash": "9964554b114fe66059cc9fb8813d2cfc802379de",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-123972",
+  "kind": "project_rules",
+  "title": "Правила перехвата поставок",
+  "short": "Правила перехвата поставок",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-perekhvata-postavok.123972/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2020-10-01T01:18:39+0300",
+  "last_edit": "2026-12-21T19:24:41+0300",
+  "status": "active",
+  "text_chars": 14810,
+  "articles": 67,
+  "hash": "ae2ff87ea588cfdbfca457235e6d2ae7f5311a1c",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-1061331",
+  "kind": "project_rules",
+  "title": "Общие правила семейных организаций",
+  "short": "Общие правила семейных организаций",
+  "url": "https://forum.majestic-rp.ru/threads/obshchiye-pravila-semeinykh-organizatsii.1061331/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2023-07-14T23:39:07+0300",
+  "last_edit": "2026-12-21T19:21:56+0300",
+  "status": "active",
+  "text_chars": 10408,
+  "articles": 32,
+  "hash": "6596fac9c901caee3e2d231baa01a23f8110d4ce",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-8115",
+  "kind": "project_rules",
+  "title": "Правила нападения / обороны территории Форта-Занкудо",
+  "short": "Правила нападения / обороны территории Форта-Занкудо",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-napadeniya-oborony-territorii-forta-zankudo.8115/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2020-04-08T11:18:54+0300",
+  "last_edit": "2026-11-30T04:51:36+0300",
+  "status": "active",
+  "text_chars": 6710,
+  "articles": 39,
+  "hash": "d71e8a6024f2272a4e8405d40be561e8e8d41523",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/19896/",
+    "post_id": 19896,
+    "author": "appolo",
+    "posted": "2020-04-08T11:18:54+0300",
+    "last_edit": "2026-11-30T04:51:36+0300",
+    "images": [
+     "https://i.ibb.co/B5kNY1LZ/FZ.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-8050",
+  "kind": "project_rules",
+  "title": "Правила ограбления бизнесов",
+  "short": "Правила ограбления бизнесов",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-ogrableniya-biznesov.8050/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2020-04-07T19:51:53+0300",
+  "last_edit": "2026-11-30T04:49:32+0300",
+  "status": "active",
+  "text_chars": 2950,
+  "articles": 16,
+  "hash": "5f444e502c2bd286dbdc9ba2cda04e9aed46c371",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-8843",
+  "kind": "project_rules",
+  "title": "Правила проведения игровых захватов / терактов",
+  "short": "Правила проведения игровых захватов / терактов",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-provedeniya-igrovykh-zakhvatov-teraktov.8843/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2020-04-14T22:16:27+0300",
+  "last_edit": "2026-11-14T18:12:40+0300",
+  "status": "active",
+  "text_chars": 9921,
+  "articles": 39,
+  "hash": "4aa9c124811381cfe99e159a721da9b6b9ce7f20",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/21603/",
+    "post_id": 21603,
+    "author": "appolo",
+    "posted": "2020-04-14T22:16:27+0300",
+    "last_edit": "2026-11-14T17:13:07+0300",
+    "images": [
+     "https://i.ibb.co/93GspDFm/image-2026-03-31-12-49-10.png",
+     "https://i.ibb.co/CtTQHcc/2a31037ef52dead87094b11167b92582.png",
+     "https://i.ibb.co/5Whp0Dhv/image-2026-03-31-12-51-40.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-8084",
+  "kind": "project_rules",
+  "title": "Правила игровых зон",
+  "short": "Правила игровых зон",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-igrovykh-zon.8084/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2020-04-07T23:16:37+0300",
+  "last_edit": "2026-12-16T14:21:07+0300",
+  "status": "active",
+  "text_chars": 4576,
+  "articles": 11,
+  "hash": "17bba934f3d5c0251846c80a36348c8460fc682f",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-8048",
+  "kind": "project_rules",
+  "title": "Правила для лидеров фракций",
+  "short": "Правила для лидеров фракций",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-dlya-liderov-fraktsii.8048/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2020-04-07T19:45:01+0300",
+  "last_edit": "2026-12-15T21:07:42+0300",
+  "status": "active",
+  "text_chars": 7745,
+  "articles": 43,
+  "hash": "7fc924790cd60f5fe45685fc61ccf79bc6339c6d",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-645651",
+  "kind": "project_rules",
+  "title": "Правила нападения / обороны острова Кайо-Перико",
+  "short": "Правила нападения / обороны острова Кайо-Перико",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-napadeniya-oborony-ostrova-kaio-periko.645651/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2022-07-08T14:12:42+0300",
+  "last_edit": "2026-09-25T17:23:12+0300",
+  "status": "active",
+  "text_chars": 4187,
+  "articles": 25,
+  "hash": "e708edb49d097d7d8eafadc7b87b9da8541d3b94",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/1936153/",
+    "post_id": 1936153,
+    "author": "appolo",
+    "posted": "2022-07-08T14:12:42+0300",
+    "last_edit": "2026-09-25T17:23:12+0300",
+    "images": [
+     "https://i.ibb.co/nMP9cpjd/periko.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-7524",
+  "kind": "project_rules",
+  "title": "Правила военного положения",
+  "short": "Правила военного положения",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-voyennogo-polozheniya.7524/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "Oliver Bonder",
+  "posted": "2020-04-03T19:07:14+0300",
+  "last_edit": "2026-04-06T01:08:23+0300",
+  "status": "active",
+  "text_chars": 3489,
+  "articles": 21,
+  "hash": "46c86702512eb7b9cd5c5c0b4bbd9b6042db9752",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-5245",
+  "kind": "project_rules",
+  "title": "Правила форума",
+  "short": "Правила форума",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-foruma.5245/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "Oliver Bonder",
+  "posted": "2020-03-06T11:55:22+0300",
+  "last_edit": "2026-10-28T20:38:49+0300",
+  "status": "active",
+  "text_chars": 7878,
+  "articles": 42,
+  "hash": "eb5dabd690bc5009e1fc034e6e6fa734d71d0457",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-166680",
+  "kind": "project_rules",
+  "title": "Правила проверки на стороннее ПО.",
+  "short": "Правила проверки на стороннее ПО.",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-proverki-na-storonneye-po.166680/",
+  "section": "Общие правила проекта",
+  "section_url": "https://forum.majestic-rp.ru/forums/general-server-rules/",
+  "author": "appolo",
+  "posted": "2020-11-16T19:03:14+0300",
+  "last_edit": "2026-08-30T20:37:36+0300",
+  "status": "active",
+  "text_chars": 3056,
+  "articles": 14,
+  "hash": "5f7698db49fb7004857ae0ebdd33cc9824fab1e5",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-3977",
+  "kind": "project_rules",
+  "title": "Правила криминальных организаций",
+  "short": "Правила криминальных организаций",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-kriminal-nykh-organizatsii.3977/",
+  "section": "Правила криминальных организаций",
+  "section_url": "https://forum.majestic-rp.ru/forums/rules-of-criminal-organizations/",
+  "author": "Oliver Bonder",
+  "posted": "2020-02-16T16:12:58+0300",
+  "last_edit": "2026-12-11T17:30:57+0300",
+  "status": "active",
+  "text_chars": 8035,
+  "articles": 48,
+  "hash": "728bfd053ee05b4d8dc5c6478d7750544de35b80",
+  "image_posts": [],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-32490",
+  "kind": "project_rules",
+  "title": "Правила войны за территорию",
+  "short": "Правила войны за территорию",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-voiny-za-territoriyu.32490/",
+  "section": "Правила криминальных организаций",
+  "section_url": "https://forum.majestic-rp.ru/forums/rules-of-criminal-organizations/",
+  "author": "appolo",
+  "posted": "2020-06-14T16:33:29+0300",
+  "last_edit": "2026-11-30T04:50:37+0300",
+  "status": "active",
+  "text_chars": 10496,
+  "articles": 46,
+  "hash": "c711514191452452b0d86fcf8ab15962d1175838",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/77447/",
+    "post_id": 77447,
+    "author": "appolo",
+    "posted": "2020-06-14T16:33:29+0300",
+    "last_edit": "2026-11-30T04:50:37+0300",
+    "images": [
+     "https://i.ibb.co/TYhHSh4/bWSdIfG.jpg",
+     "https://i.ibb.co/SDSHkJ7/WPRsGwy.png",
+     "https://i.ibb.co/vvq8nRx/hQHIlNw.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-8240",
+  "kind": "project_rules",
+  "title": "Правила войны за материалы",
+  "short": "Правила войны за материалы",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-voiny-za-materialy.8240/",
+  "section": "Правила криминальных организаций",
+  "section_url": "https://forum.majestic-rp.ru/forums/rules-of-criminal-organizations/",
+  "author": "appolo",
+  "posted": "2020-04-09T16:54:17+0300",
+  "last_edit": "2026-08-30T20:46:56+0300",
+  "status": "active",
+  "text_chars": 3975,
+  "articles": 24,
+  "hash": "23bc4c8844c09743315bf4f853862655650828f5",
+  "image_posts": [
+   {
+    "url": "https://forum.majestic-rp.ru/posts/20174/",
+    "post_id": 20174,
+    "author": "appolo",
+    "posted": "2020-04-09T16:54:17+0300",
+    "last_edit": "2026-08-30T20:46:56+0300",
+    "images": [
+     "https://i.imgur.com/PtBMs6u.png"
+    ],
+    "document": false,
+    "linked": false
+   }
+  ],
+  "unread_images": []
+ },
+ {
+  "id": "project_rules-8672",
+  "kind": "project_rules",
+  "title": "Правила государственных организаций",
+  "short": "Правила государственных организаций",
+  "url": "https://forum.majestic-rp.ru/threads/pravila-gosudarstvennykh-organizatsii.8672/",
+  "section": "Правила государственных организаций",
+  "section_url": "https://forum.majestic-rp.ru/forums/rules-of-state-organizations/",
+  "author": "appolo",
+  "posted": "2020-04-13T20:02:07+0300",
+  "last_edit": "2026-12-21T19:20:41+0300",
+  "status": "active",
+  "text_chars": 34301,
+  "articles": 94,
+  "hash": "1f3ba783e0386d28e101b742e72ba18e8592032d",
+  "image_posts": [],
+  "unread_images": []
+ }
+]

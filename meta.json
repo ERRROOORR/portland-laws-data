@@ -1,0 +1,14 @@
+{
+ "collected_at": "2026-12-28T01:35:20+03:00",
+ "source_file": "portland-forum-2026-12-28.json",
+ "documents": 84,
+ "articles": 3417,
+ "errors": [],
+ "built_at": "2026-12-28T00:02:47+00:00",
+ "files": {
+  "articles.json": "3758192dcbcad2c03ab566c3bdd50c8fab044fae6839e7697dd77ba9c704319d",
+  "links.json": "6bfe457a8deb37f544bad8dd616b58a3d76c045d152f3ef2dd490ba9c8bb9f3a",
+  "documents.json": "82461f314333b9fb0659df1f6cf231f3b7fa409e34984351cda27c0b609841ef",
+  "changes.json": "e05e8d467f8c61f1616f24cf1b0c3e7b5d5147082a9824738ad9e278295669b9"
+ }
+}
